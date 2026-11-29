@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-11-28T21:46:39.022914+00:00",
+  "scraped_at": "2026-11-29T03:04:06.892669+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 15,
+  "count": 16,
   "lenses": [
     {
       "period_days": 7,
@@ -24,7 +24,7 @@
       "tiktok_link": "https://www.tiktok.com/music/-7432813243158039329",
       "cover": "https://assets.tokchart.com/images/sounds_data/cover/33/33356c67670e1cad30beacf4a99e39bcf95bb8eca8fa02f3a453b2b9201801a0.webp",
       "period_days": 7,
-      "tokchart_url": "https://tokchart.com/sounds/cheersto90s-suono-originale-cheersto90s_7432813243158039329"
+      "tokchart_url": "https://tokchart.com/sounds/tt-original-sound-jikolatte_7432813243158039329"
     },
     {
       "rank": 2,
@@ -160,6 +160,18 @@
     },
     {
       "rank": 7,
+      "title": "Key",
+      "artist": "Blondshell",
+      "clip_id": "7667612537521801243",
+      "tiktok_uses": 102000,
+      "tiktok_uses_24h": 20800,
+      "tiktok_link": "https://www.tiktok.com/music/-7667612537521801243",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/c6/c67cd72541da5dce1ee20b97d7c6328e362e41bd6701a73f7f76e360cae47043.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/blondshell-key_7667612537521801243"
+    },
+    {
+      "rank": 8,
       "title": "Original audio",
       "artist": "by ★",
       "clip_id": "7432813243158039329",
@@ -168,10 +180,10 @@
       "tiktok_link": "https://www.tiktok.com/music/-7432813243158039329",
       "cover": "https://assets.tokchart.com/images/sounds_data/cover/33/33356c67670e1cad30beacf4a99e39bcf95bb8eca8fa02f3a453b2b9201801a0.webp",
       "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/cheersto90s-suono-originale-cheersto90s_7432813243158039329"
+      "tokchart_url": "https://tokchart.com/sounds/tt-original-sound-jikolatte_7432813243158039329"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Ghazali",
       "artist": "elyanna",
       "clip_id": "7704144386930591796",
@@ -183,7 +195,7 @@
       "tokchart_url": "https://tokchart.com/sounds/elyanna-ghazali_7704144386930591796"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Original audio",
       "artist": "by DJVICTOR506_OFICIAL🇨🇷",
       "clip_id": "7508835123119311621",
