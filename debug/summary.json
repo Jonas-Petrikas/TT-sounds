@@ -1,22 +1,22 @@
 {
-  "checked_at": "2026-11-30T00:22:19.175681+00:00",
+  "checked_at": "2026-11-30T11:42:30.416783+00:00",
   "runs": [
     {
       "lens": "Trending in US",
       "requested_url": "https://tokchart.com/trending/US",
       "final_url": "https://tokchart.com/tiktok-trending-sounds/united-states",
       "rows": 5,
-      "html_bytes": 83921,
+      "html_bytes": 83914,
       "raw_html": "debug/raw_7.html"
     },
     {
       "lens": "Fastest growing",
       "requested_url": "https://tokchart.com/growing",
       "final_url": "https://tokchart.com/tiktok-trending-sounds",
-      "rows": 9,
-      "html_bytes": 85230,
+      "rows": 7,
+      "html_bytes": 85900,
       "raw_html": "debug/raw_30.html"
     }
   ],
-  "total_rows": 14
+  "total_rows": 12
 }
