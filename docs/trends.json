@@ -1,17 +1,73 @@
 {
-  "scraped_at": "2026-11-30T11:42:33.774749+00:00",
+  "scraped_at": "2026-12-01T04:44:50.917124+00:00",
   "sections": [
     {
       "key": "tiktok_formats",
       "label": "TikTok video formats trending",
       "items": [
         {
+          "title": "Three Malaysian creators win titles at TikTok awards Southeast Asia 2026",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQN2oxVTFnLTYyX2dKTWtmRkFEdURDeWNnX3ZfZS1zTHl4QzdzWXhsWGI0S19JYnRuUHpNYXdhelV2eHYwY2tmV1FMZFRQVW5JeEItUzdER0pmY3pGNy00My02ZUZoM19qQWVhNHdIM0JOSS1XNHgxRWstS0pTMy1Dc3JfbklvXzRLUWFkbEE1SDVPNVZZQmROalNmVW0xdFJkcXFiSUFYYnZiUXN1Uk1YYlU4Z0xkQW1PRXpYQ1d1X2I3dw?oc=5",
+          "source": "The Sun Malaysia",
+          "thumbnail": "",
+          "meta": "1h ago"
+        },
+        {
+          "title": "James Dougherty accuses parents of abuse in new podcast interview",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQWVRRM3pPTDBVS3l1N0pBOUV2eFlTYmhSSWJTTlZOQ0htZ3Q2NW9jMTlCaHM4R2ttUnJVeHVUVHVUMjQwbHR6czBZREZPeGI2clRndFJTRHFMUmMzZDFMUnFWY2RuQ3I5MjVGS29BR0dhY0FQSkpiQ0YzcFk5bzNBUE41UE8yaU9vdDZIMVZRZTYzcFNaUkRwN0NVbEN2Y3d6TVpOWWJlQTZjYmNIRUxLZHByUFZCVmRoRlRacVVjTGt0c2dhVGRMVU1PcjlxQ0haMjZoX3NWX3VJMU82M1ZBTkRGNzF5cU9TVXJlZDk3RlpzRWZYVl9XQktTUmktWlRxdWJ3ZA?oc=5",
+          "source": "Detroit Free Press",
+          "thumbnail": "",
+          "meta": "9h ago"
+        },
+        {
+          "title": "Amazon Music Names Former TikTok Executive Toyin Mustapha Senior Business Development Lead",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPbjRzRGZITm85U0diZ0Joc1I3TEJBR2VMY2NhUEJTVHRGNDhnYzVSdUVuU2xhRHN3NmVWaVZpdnA4bHk1alhlLTIxd1I0a1M4ZTk2R2d0YjI4LWxHdVJOQkFySU1QNmsxVmR2anM2ckVuYnBuaHo2MUI5ckltQlV4dHZsQ1hvQ0ZJczNCME1WRFEyQ3cxWENNRVBfaF8tNVBQdXR1RTd2T3BwVDJOT29uYVZWa1RaZk96MC1nVmlLa1BnU0duQlBLN3VnR2NUTV9fZmtZZGc0OXpGbTBxV1c0?oc=5",
+          "source": "Music Times",
+          "thumbnail": "",
+          "meta": "13h ago"
+        },
+        {
+          "title": "What Is the “My Moon My Man” TikTok Trend? Feist, FINNEAS and the Song Taking Over Couples’ Feeds",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jeEpGZWNDcWhVRGFpRW5YbXEwX2plRHJPZThJbVFtN3BBTFRaUjQyXzAyVnh4Zzcta0hPaUdlT2JvWDBqM05pMUthQjhkVTQxSERmUmliSEZSTlUxUUJRNmZDQTV5TVFZUlFwR2Jn?oc=5",
+          "source": "Neon Music",
+          "thumbnail": "",
+          "meta": "14h ago"
+        },
+        {
+          "title": "50 Best Gifts For Your FoodTok-Obsessed Friends",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX0FYeTlSLVJEZnFKYlZjaGtVWm1BNnBpY1d5MnJtbW1jWWFwd3dYa29FT0tXamg5eXNMbnI2ZDQ0WVJyWFVDN21pOVdZRTRQZDhqQ2Q3all6S1FSck9WNDFPME5rSURIQzlHSnFuVWc1aV9KX1NtamVPaWVhUTNEVXR3TzZEaG81dnh4Uy04TDgwU0xSUEw3QlFKX1NxOWs?oc=5",
+          "source": "Delish",
+          "thumbnail": "",
+          "meta": "16h ago"
+        },
+        {
+          "title": "Beware #ToxicTikTok: the creators giving out terrible dating advice",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xeVg2TkJwMjZkX3g2Q25uZXpGTlhhQTJkTlg1TjByRHJBM0ZHTVBtOHZyNzJoV2hObXhmZkVuXzluVFRwemN3NDdlUkZ4eXZwNklMcEtQZnZyZlRINTFSdFpQb2xMQQ?oc=5",
+          "source": "Mashable",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "They aren’t looking for diets—so why are 9- to 12-year-old girls watching so much weight-loss content on TikTok?",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PdExRS0dDV28tanNTMGp6WUJDS3ZpVk1vVl84UUxQWDE2Z2NDcHN6MkpJaUxXd0oyMFVTUkloNENLNmREa1Fpeld4a083VmM2VmQ5eUFqWkhzdFZJ?oc=5",
+          "source": "EurekAlert!",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
           "title": "Moving Past Dancing Viral Videos on TikTok: A Driving Force for Culture and Media in LATAM",
           "subtitle": "",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUEVsWWZiZk90WVZLNWxoM2RNeVYtUlBZWmhFSERpcWFzUUxHaHNhRHFzb3l2ZU5rcWlhOEh4NTFrbTFzTjNmMzlWUzQydnc5bkU2S3RXNXdaUllPTlVXbUNPY3BNb3FuOE1zTlRVdHhuM3VIcW5ZSmE4YXNISFI5eE1GcEVMZzV2WjlvcWk2Um16cGVHSGZ6cHN3eDMtUDlJZ0NQaDg4WDljeUJHNng4RDlhckFOSVlXX0hPek9NX0JlWXVnNFNJbkp3?oc=5",
           "source": "LatinAmerican Post",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
         },
         {
           "title": "Severina and Italiana: the viral TikTok dance challenge",
@@ -19,7 +75,7 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDBVTjR4ZDlmWExJTnpQNG96VF9XNzFMU0hGTHBKclAxUkFHbkJfc2tzaDVYWXR5N09GRzg4emxONlQwRHNQMUVMV2cyYkhseDBSMGowX2V1RG8xUmpjblE1NzNDaWY2ZW9hdDRmZjRTZHJJcHRPeEczYkZpWTJnTWYyRG9RNjN3dndkTlVSaW9nOVRsWXRsS25Tb2ZPbU40ZWZfQmxNeVRGbEMyUTdjTjR4RUJvSjlqdjljN1VIYlYyQQ?oc=5",
           "source": "KarloBag.eu",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
         },
         {
           "title": "Beyond the Binge: Why Netflix, Disney+ and Other Streamers Are Betting on Short-Form Entertainment",
@@ -27,7 +83,7 @@
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenBfVVJzcjduZk9yemVxbExfWU5NWHdsbk92UTFnVlVzRUFURDJTT3cwYVMxS3BMYm5sOXhxRHp6TWFqYmpSdEpEWUZzc1lfbjhJSjNpM1A5SkVZTTlYRGhMNlhtTGlpUW5JUms5czNCLTZSZlJiNXhEUE1JdHdiUGhzaEc3eWlYQUNZWjlmRkxXc1VVR0dyeTdyUmlIOGdNZFgxWUkwNDZkWTdWS0o1YVBRT1FVd0N5NlBNOTJIY2k3UzBrdWphTy1nRWdxN2J6?oc=5",
           "source": "InsightTrendsWorld",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
         },
         {
           "title": "What to know about the viral 'Cat in the Hat' trend prompting school warnings - ABC News",
@@ -46,20 +102,44 @@
           "meta": "2d ago"
         },
         {
+          "title": "What does ‘mogging’ mean on TikTok? New slang word becomes viral trend",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdUIwMjA0OVZBSTBwNHZWdTlHTEcwWGxHVm13WjRjQTJNdmFMRVh5MEI4bDAxTG5BRlR3eG5SOU5DNE5hZ2NGZUZ1OWExTDMzQnFfak9ZNHc4NEczUjdsN0VXaUw5TEYzQmFKUHIyeDlFUWZ3M0hXVkFmcTVKQzk4Tg?oc=5",
+          "source": "Dexerto",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "What is the blue smurf cat on TikTok? Viral meme explained",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNall6ZjJRanFjdWxvUmhuNVBra3BZR01yN0tqcHVNMU9rakYxMFA2Mm5LeXIyQ1NuYnJrejdCUnJDRl82QXZ0aFFFTDV2QmtJQ1dlZTdjM1FYQV9CZE1JS0x6dGg1WGw2TzlVMFk1cl95Qmt2alBJazJJYW1zT2taSXoxYnFxc29CTWFfZHlILXk1TklHSjR4aTd2OERkZ0E3bHRidVIzMA?oc=5",
+          "source": "Dexerto",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
+          "title": "TikTok’s viral marshmallow game: What is it?",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTWM2WmNZQUx2MXlPWFhQaHZ0d001U3lZS2FtTWRFdDJja2tVYmNlMzZZMEx3cmVsa0JSbGlVNW5CQkJIcWVwSW53NFdUN1VLQU9iX251dTJmZWtFclptZ1hkNWZvY1Q4NDJ6cjJ2VnMtQXRnb3BWeXZaVHZjbm9tVUZWaV9kOE5zdi0wZnlJblZudw?oc=5",
+          "source": "Dexerto",
+          "thumbnail": "",
+          "meta": "2d ago"
+        },
+        {
           "title": "CJ is everywhere: Singapore brands join viral meme trend after GTA VI launch, Digital News",
           "subtitle": "",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONkF0YkVwQUFDMU9WTjh1RmdXMHdTZUZ6RGt0bFJmSlhDdXpJbUh1dGNYcHhhTk1xU1I0UHllYTdIWHoxQUlxekNfTWdOYlN0T0hPMFVCOGZER2p3ZkZXS1dFZHNUZ1dPalZwR3lFQlg1YzNrVjN6eWN3Q3Q3VlBSemhyMndIUzA?oc=5",
           "source": "AsiaOne.com",
           "thumbnail": "",
-          "meta": "2d ago"
+          "meta": "3d ago"
         },
         {
-          "title": "Pierce the Veil: Why TikTok Is Turning Established Music Into New-Generation Hits",
+          "title": "What is Huggy Wuggy? Schools worried over viral Poppy Playtime TikTok",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEowSW96OXMtN3NTdV9BdFJFc2ZjZUhjM2ZqRHN6b3U4OTQ0eVAzWWtFcC04bDh3NXJQVkdwdC02UDBjeHlObXVLZktBVFMxTDdDXzJpQUs5NEVna2dhLWZ2WUZJYjNxZ3dPTnppSlEtUFRjdGM4QVE0THR3ZlZiSlZNMG1laTNIbTREV1ByeUtqV2ludU1Td2JJTFE1Znhobjd1Tzk2c215LWtIeGQ2cDRfQlc2ZnZnZU91Ng?oc=5",
-          "source": "InsightTrendsWorld",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMnZnb09TNk5lamwwZlA2bnhMekFwM2k4WG55U3dQVTlDZ2xTakRJd3lTT0RULVFyLWc0Y3pHSUFTckphb1dzMnl2ZkU3UjVQTjdfWHNLR1dQRTMzQzNqaWhYaklseHNrNWFNVzV5ZDJwUVRmUXpka1JxMElYdEZlblAzV2FqUlEyYm13MmFELVE0bGx3T1F0NHByZXRWdjJQQnN4cUFYOVBNeFR0QVBMRVU2bGFoUQ?oc=5",
+          "source": "Dexerto",
           "thumbnail": "",
-          "meta": "2d ago"
+          "meta": "3d ago"
         },
         {
           "title": "TCL Backyard, the viral 2v2 football tournament taking over TikTok",
@@ -68,86 +148,6 @@
           "source": "nss sports",
           "thumbnail": "",
           "meta": "3d ago"
-        },
-        {
-          "title": "The Vogue Business Beauty Trend Tracker",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE96eFRtR1g5NG15VmJxdk9GX3B1V1FJdWRDdkJPb1pHMWk3d2pwMV81WFBURlJxaHRadVZTWUFKR1VSc21KX1lyVTUxa2NSa05nRmxUU1FRb1hFVWNvc2hDZ25YYUQ0Y09jMzNhLTZuWGk?oc=5",
-          "source": "Vogue",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "What do Bunny, Cat, Deer, & Fox mean? Viral TikTok trend explained",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbEJkaHFvODhNSHQyMlR5ejhFN1NBQnJVOXZPRUVnNUI1WmZzeTIwdi1STjhLaWhpXzhaRG1jUGhzZmpTX1U4ZWZsMHRzX0d2djZzZEpicGplTWtUOER3MEV6bUVPMVJNMU1fcE9USWVtdVF6TnRGLXNvekZUQW1oLUdhbkVldXphZ3EwZUp4alRmaGFOUnhSYVdTYU9CVHFBQjI2OUxWU29NXzA?oc=5",
-          "source": "Dexerto",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "The Best Gifts For Teenage Girls, According To The Daughters Of Team Vogue",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3OGlETU1ma0tLUGtIckV4LU8tcW9ZRkU1N0FJTG8yclk3d2txTUFkdTdqS1ZpWi10OGpRMEVwcG5iNE1hUjZTLWI4blRQVXZwOTVBTU42WEo3VkpXdHZaQWdsZG0xNWszLVAyUg?oc=5",
-          "source": "Vogue",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Dubai's Viral TikTok Fragrance Dupes: Luxury for Less",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0tpampWYlBtQkZ6NXRLLWtROUhxdmxVd2RmTFptNnh1aTNKb2lmODQ0UGFpSWRzUFQ5ZHZzZmZPNWQ3N0JaMWtWb3VOSGpNUTRrQjVtbmtkZi1iSExIbFl6TG5YMUdEeFVVS0VrejJVTV93VlRZckNsa0ZTOWd5MFAwZHRPdlFiSFprN3RNUQ?oc=5",
-          "source": "Fashion Times UK",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Chicken nuggets: is response to viral clip a storm in a takeaway carton, or ‘the British pizzagate’?",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV1VmRkhuSGVQUkNyeXdQWmhIZmExclpKQmd4T29qeHp1dmh3M2U5R1VUX1NfT1NaMGplR2F4S2U4VVhGb3ppb3NFdzZXYlhObmhoS1N1eHZleEN0bnNGaXN0S2MtTF9nbzF6a1ozYXYtbXFqMGVfTjVVeUdITWd3NnpQeDRheG5jb1c1NHViZDU3c0V6UFotdkxCTmtveFVUZFVtWEFpRTNfWUhzSVY0eTZuV25LUlJFcExYWHlON2pfMGYxZ2N3NUg5YkVLdU1lV0FMVHpjVkY?oc=5",
-          "source": "The Guardian",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "What is TikTok’s viral ‘upside-down smile’ trend?",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaHBoUDN5d2JoVDFZVFktcl9PR18zaXoxbVpwdk9VdTNCc19SQWhSX1NOUll5eUt6Yy1pTFpQenJkU3g3T205QkpsNENNMjY0NUZzUHVFeDJGRXRVSy1FSlJ3YmdiSXlhZlRqRmwyc3JMYjYxdnF3SjdQMzR6M195cTF6ZUdUTkZ0eTc4WDF3?oc=5",
-          "source": "Dexerto",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "How to do TikTok’s viral ‘MBTI Chemistry’ quiz",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOUhXV1NKS3NQaXp2NkRsVjdiWWY3cmx1WERBM1ZQM0lsY1pjaGlaNHB4TnVUbnljcDVqUExTMUpXY0F1UTJhVTlvS0xQdVdVQkhfMWlkQ3ZvVTdWTlB3RmpqYkJvMEw5TlZhOW95OTNDaklBZTRDaDBCQnZEenNRamNGWXh0aG10LVhB?oc=5",
-          "source": "Dexerto",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "How to do TikTok’s ‘future baby’ filter trend",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTzJUNkNISVg5MlBycjBGWGhuLUpKbUZ3UGZmd0I1T25EdEl1Tk5QTjdDS2hpcU5UM2N6WW5pSDFkRHVlUVc4X0ZzQk5jc3RaVUVwSzdkOUdGZG9SRWREMl8tZkVydVpqODEwRERvcnR4anVfMDh6ZnV0eWdZTU8tX0JJNGs5Z1NSOVRHSEUzNW5PSlU?oc=5",
-          "source": "Dexerto",
-          "thumbnail": "",
-          "meta": "4d ago"
-        },
-        {
-          "title": "What is the Ohio joke on TikTok?",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNY3N6U19jRTdMZk5ZcFB3Zi1yRlF2LVNoTlhEWHlkUkx3LXQwVUk5dGh0Q3VoZ3M3V2ppSkdzRHlsVWMxZ2RMSGVRZ2ZpakY5QWN1dmpfb1h6T3dlbTlreHQzd2NLOHpKQ2xOTl9GdVcyYVRkbnUxcnc5eWRRaW9LVzVQNTc?oc=5",
-          "source": "Dexerto",
-          "thumbnail": "",
-          "meta": "4d ago"
-        },
-        {
-          "title": "Outfit Filter: How to Get Random Outfit Generator for FREE",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1aZU4zblhFQ2dIWlpZQUpmRDRTbldEWUxCMmp1dldKTkZvN3RFMl9xN0l4bFVzazRnZHFpS3JPLTlfM1BRZGRGZlJ1YkhQNlNHQVJYTnRGblp3bGNmVTNKUm9idEJOUFdWOXBvbUx3Sk4yajN4MF93WS1YZzY?oc=5",
-          "source": "www.perfectcorp.com",
-          "thumbnail": "",
-          "meta": "4d ago"
         }
       ]
     },
@@ -156,36 +156,68 @@
       "label": "Instagram Reels formats trending",
       "items": [
         {
-          "title": "Instagram Reels and product demos are coming out ahead in creator content",
+          "title": "Delhi Coolie Earns Rs 5,500 a Day: Creator Follows Porter Prakash Through 12-Hour Shift at New Delhi Station",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbG9CM2VDOG1XY3JOZ2JKemt0STEyc0xreUZoU25vWjRxVTJRYldiOGQ2cHlZQU0xOHB0LTZfN0hoWTBVWW1kbEdGZlZILTlLRWxBcjUtblNpc1FCbFVWR2VKSjB2WGhYNWRrSV9qck1nNFRCREdIVy1RQ2p1blBZZk1TX2l2Zkd1R1c5VWhaeTg0SnRoY2Q4c0pobnJUQ2tmbTlQZDFWOUh1SENoRjFlRkpB?oc=5",
-          "source": "Modern Retail",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTGE1MEFHZGxZSmJTbVJpdU5fTWw4aTA3SmlBOWZ6T1pKeUxhOWpLRGJkSVlweTJOT25IV2JfNlJ6RWtWc0lEVDFjSkxnUldMZXMtVW5aWC1BSGNPU1plQ3ctOHBZc2VPVFAxbE5tVVZpNnN6aHM1X2ptNjFISFhvQzVwNlJQLXBrbVhabkRseEgtaG5RYXo3YjVrSVNfZzJ4bERr?oc=5",
+          "source": "theopenpress.in",
           "thumbnail": "",
-          "meta": "6h ago"
+          "meta": "2h ago"
         },
         {
-          "title": "WATCH VIRAL VIDEO: ‘Grout Bhar Denge’ – He Once Earned Just ₹500 a Day as a Tile Worker, Then One Instagram Reel Changed His Life Forever",
+          "title": "\"How to Torture a Cuban?\": Content Creator in Spain Has the Secret Weapons",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbTdIajdLSjl2dGZFcFR3Y0tYS05XbTJqTzZXaDVLNl82WkR4aDNWREtKQWR4ZTJqYjZTVUxrSzdWNGpJaE1paGVETENoTkxyYkUzcFZvU1pYWFBZZEVjcnNrcjBxcTJQTS1oMjc0OTNtRWJRQTc4eWpmOHNXMmFNUWg2cWlpeDZvUHJsYl9NNU5pMHAzT3ZQTkhic1h5djhHZDlqQXhPdHRMai1XaU1MdlJER0VNVzhaOUpWOE02ZnlxWlVjVEZfUnA2NnhsU3pUYmF6VXYyVnBhWnd5YmFqckE0MXMxWi0yME96bnBmWkljdkhUc2VUUHVLellRV05rcFRVSTdyZzdtX1dVLUFr0gGPAkFVX3lxTE1tN0hqN0tKOXZ0ZkVwVHdjS1hLTldtMmpPNldoNUs2XzZaRHhoM1ZES0pBZHhlMmpiNlNVTGtLN1Y0akloTWloZURMQ2hOTHJiRTNwVm9TWlhYUFlkRWNyc2tyMHFxMlBNLWgyNzQ5M21FYlFBNzh5amY4c1cyYU1RaDZxaWl4Nm9QcmxiX001TmkwcDNPdlBOSGJzWHl2OEdkOWpBeE90dExqLVdpTUx2UkRHRU1XOFo5SlY4TTZmeXFaVWNURl9ScDY2eGxTelRiYXpVdjJWcGFad3liYWpyQTQxczFaLTIwT3pucGZaSWN2SFRzZVRQdUt6WVFXTmtwVFVJN3JnN21fV1UtQWs?oc=5",
-          "source": "The Sunday Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRWd3BwdVhhWnlmX2tUNEpOS1JvUkp0R2MtUlY2b0kwSVpoRjdIYlhUZThqY1o0RjlVN24wZzg1dS1IM0l4bUc1S0d4QmRadVZkTEE5ckpkdjdsbzdyelQ1V18xWnpOZ05HS0lieVZBckMzXzZ5aDE5bWdOaGN0dWRyaGVNc1hVZ2dKQjNmY0piSTdsUzRfN0YyZjN0MWxMYm1iLU12UEl3dFZScTRfcmVONUd1RThzMDNMTmpTQWg5QTA?oc=5",
+          "source": "CiberCuba",
           "thumbnail": "",
-          "meta": "22h ago"
+          "meta": "5h ago"
         },
         {
-          "title": "Beyond the Binge: Why Netflix, Disney+ and Other Streamers Are Betting on Short-Form Entertainment",
+          "title": "Kushal Bhuva News and Updates",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenBfVVJzcjduZk9yemVxbExfWU5NWHdsbk92UTFnVlVzRUFURDJTT3cwYVMxS3BMYm5sOXhxRHp6TWFqYmpSdEpEWUZzc1lfbjhJSjNpM1A5SkVZTTlYRGhMNlhtTGlpUW5JUms5czNCLTZSZlJiNXhEUE1JdHdiUGhzaEc3eWlYQUNZWjlmRkxXc1VVR0dyeTdyUmlIOGdNZFgxWUkwNDZkWTdWS0o1YVBRT1FVd0N5NlBNOTJIY2k3UzBrdWphTy1nRWdxN2J6?oc=5",
-          "source": "InsightTrendsWorld",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuZ21Oczg0dzlEMUJKQzVQQUMwUGRDQUpNMURueU5PTGF4NWJlNW9wcUcteHNuTXdUWndldFMzRnluX2RHRDJUNA?oc=5",
+          "source": "Adgully",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "11h ago"
         },
         {
-          "title": "Step Aside Quiet Luxury, Maximalism Is Back with a Vengeance",
+          "title": "SA reacts to the latest clip of Lasizwe's old teeth",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPXzJpNEwzU1dBNU9NVnpCTW40cDV2ZXlwLVZGelZDeU41Y05Uanp1NnRiYnJ1akx2NjAyQ1F1SS1wMVFyT3FYaWR0aU02S3RtTlBZbFRhX0JVUlpyejRHV1Bxa3BkOVJfOTBsc1dNZXh4S0lnNHRjQmZ5SWdRQnd0LWxVNzFoT3d0UG5EMXV6UmFIaVh1QlFMTlln?oc=5",
-          "source": "Elle Canada",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFVtUmFDYXZBV1VKLTZoM2ZFMHpjQnlkeWx3VEVoYnRmZFJlNjZKNXFDWWtxU2hNUzNha3lqeVVlY0JPTmpxT3kxemVVb3JSZ1JxVXY0SGZickZvYnV2XzZmazE1VXhKUVozT3E5a0VvUzJaVm1IOFJLTDVoZnF0VmNZVTdEX2d6WGVTM0JhczItR21HT0hnakt2M3oxQ09MZlFVNHFB?oc=5",
+          "source": "Briefly News",
           "thumbnail": "",
-          "meta": "2d ago"
+          "meta": "15h ago"
+        },
+        {
+          "title": "ICC Hiring Content Creator Specialist in Dubai",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPamZpemZFWXM4MXlxZkVSczlGMkljTFFDUXdyb0Q0UjRFcEg2Z1htaVdGbWQyNDEzbjlyUExjMG43dWtkc2N5ejhzS3REdDBWbjRRYTh5MG1IN0EzQlFKcUFhWjJnN0NseXc4UEd1SEZvOGZaNzV6U3R4RGVxVV9lUVdUa2p0REVHRk1uaGJlOGU5bEE?oc=5",
+          "source": "News Karnataka",
+          "thumbnail": "",
+          "meta": "15h ago"
+        },
+        {
+          "title": "Instagram Brings Its TV App To India On Apple TV, Fire TV And Google TV",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHREbUF0eFNmQnVveV94S0lyU25oY1pCN2xQMlV5RWlvWi1jYWlBSjdsZDZETmpaUDFKSkVIM0gtbThKY3lEZ2ZTUE5oNUNsdHl6QWwxZ25iMkU1NGctSkdkNWl4ckhVWHJWUjJyWkV0VkhHcG00bFBHRTN2YUduZkdXeU92TVhUT3dXQVY5NEh2SUowNlp3VDl4SU9jMlhHdXpN?oc=5",
+          "source": "Net Influencer",
+          "thumbnail": "",
+          "meta": "16h ago"
+        },
+        {
+          "title": "UK Social Leaders Pick the Standout Campaigns of 2026 — LBB - LBB",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ENlBXNkdrZ19TUXg4RTJTb1huUUhqbjZ5Xzh4bjhnRjUyWEtLWmZCdkJrMmcwZ2lsNlJYaGkzVHFVa0JrdXRqd2xUVzFXZGkyTHNiZFNSNnktVTUwb09RQTY2UGtXazZDVkItLXFERXhQMXA2RkNaQTdIQk9XamM?oc=5",
+          "source": "LBB - Little Black Book",
+          "thumbnail": "",
+          "meta": "18h ago"
+        },
+        {
+          "title": "Yorby AI Coupon Code YORBY10: Get 10% OFF All Payments",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUWpXYi1vak84WXEybEtJU2w1TmxJbXkwVDQxQ2FzajY0VHFoam9YMnEwc25lNHQwWGlmYUZzRjhpNHhmc1EzRFM4QVBHQTNLUTUtTExMaHpuSG43WlFqQkRSUFM0ZWZ5bWVpM044eVRCQ3VjMlIyUnhzN1pzaFpGNEw2a2w?oc=5",
+          "source": "Steady",
+          "thumbnail": "",
+          "meta": "19h ago"
         },
         {
           "title": "Instagram’s ChatGPT ’80s Photo Trend Goes Viral: Here’s All the Prompts to Try",
@@ -193,111 +225,79 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaYVBIRzRzNVlOZmttTmhFa1JnVTVFZjRXQ1ZsTFZIZ3l0b3JyTlh0dnp1cFdUV1lfVDVWU2dVNzdpUFdBQjNJOVpTTThFQ29GVlgtbDZWUjhCdUpwMEtaaFZaTnNlSm1fTWRCZTFPSGlSZW0wS0E?oc=5",
           "source": "TechJuice",
           "thumbnail": "",
-          "meta": "2d ago"
+          "meta": "21h ago"
         },
         {
-          "title": "Instagram Is Coming To Your Television, You Can Now Watch Reels With Family And Friends",
+          "title": "Instagram Reels and product demos are coming out ahead in creator content",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOR2ktNUF3ajlNeXE0TkRzUFkxSXNVeDZTQkc2U3R6Zy1jaG1jdVZ6NDdldG5OSFhfUUhBSGNQbENyaWdlMW9wbmc0b0hlcEkyMFdqeWMxLW5OdWhMdmw0V3F3N1JCRlFHTUFVNk5hODVBYWRaTi1FMkw4MzJrUmY3dmE3MDROcjhuYUZ2eUpXdlM3bUNkVDFjV3REdGZ4NDBDV3FOUlc2c1NwanBBWFVDd2x3UXBuanFqWjJkYXI5SDdRdXZTLTZuampmZmx3N3FWdmZDaGR2bDRnT2NYSXFGaU1jamZJc19Ia3VGVdIB7AFBVV95cUxOR2ktNUF3ajlNeXE0TkRzUFkxSXNVeDZTQkc2U3R6Zy1jaG1jdVZ6NDdldG5OSFhfUUhBSGNQbENyaWdlMW9wbmc0b0hlcEkyMFdqeWMxLW5OdWhMdmw0V3F3N1JCRlFHTUFVNk5hODVBYWRaTi1FMkw4MzJrUmY3dmE3MDROcjhuYUZ2eUpXdlM3bUNkVDFjV3REdGZ4NDBDV3FOUlc2c1NwanBBWFVDd2x3UXBuanFqWjJkYXI5SDdRdXZTLTZuampmZmx3N3FWdmZDaGR2bDRnT2NYSXFGaU1jamZJc19Ia3VGVQ?oc=5",
-          "source": "Times Now",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbG9CM2VDOG1XY3JOZ2JKemt0STEyc0xreUZoU25vWjRxVTJRYldiOGQ2cHlZQU0xOHB0LTZfN0hoWTBVWW1kbEdGZlZILTlLRWxBcjUtblNpc1FCbFVWR2VKSjB2WGhYNWRrSV9qck1nNFRCREdIVy1RQ2p1blBZZk1TX2l2Zkd1R1c5VWhaeTg0SnRoY2Q4c0pobnJUQ2tmbTlQZDFWOUh1SENoRjFlRkpB?oc=5",
+          "source": "Modern Retail",
           "thumbnail": "",
-          "meta": "2d ago"
+          "meta": "23h ago"
         },
         {
-          "title": "20 Most Downloaded Apps in 2026: From ChatGPT, TikTok to Instagram, WhatsApp & Google Gemini",
+          "title": "Now, you can watch Reels on big screen with Instagram for TV: Details here",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZE5xQXljakNFMFU1ckt1V0ppbkRiNld2VHh2TkIwOWxDYm04UmswNXRwNUg1Vk9wQS1UYmJJYm96bmVZWjJSdjRnYWkxd09WRk4yeDJPQ0pkX196b0pGVmEwQUNMRHpBcEdNd28tOFNMRWtIX2N2YkNBLU5ZRUQ0TDBSM3NBbTdyTjNFV2lWR0NydEpDTVdtcHYtYVFtYmlWTVAxZFdkaDhaZklpbVg4cUZzeEhrV1V6aXR6cmVJNnJIRWlVVElqRnBRMjZjX1BRcXQ3azZ30gHWAUFVX3lxTE1kTnFBeWNqQ0UwVTVyS3VXSmluRGI2V3ZUeHZOQjA5bENibThSazA1dHA1SDVWT3BBLVRiYklib3puZVlaMlJ2NGdhaTF3T1ZGTjJ4Mk9DSmRfX3pvSkZWYTBBQ0xEekFwR013by04U0xFa0hfY3ZiQ0EtTllFRDRMMFIzc0FtN3JOM0VXaVZHQ3J0SkNNV21wdi1hUW1iaVZNUDFkV2RoOFpmSWltWDhxRnN4SGtXVXppdHpyZUk2ckhFaVVUSWpGcFEyNmNfUFFxdDdrNnc?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNemhXUVI0cUpVTmZld3R0clpaUzJwdlpoZGlfT0w3SFlxTGdIVmIwOUt0N1E5SUx6Y0k0eW9JX190Ym00TUdYZHBBelBENlZDZ0I3NDlzRmFQVld1WjVRM3pvdktBYnZfMDdhYnA4OFBHSnBsUkhxUVpYT0Z4THhYVllseDN5QVJESWVtTUNhWXhIanlxaUxldGlraXVOQ0htdVN3Zk9HLUFldm9uR2pka1BWZy1KMXZTd2kySkdYRFVtYkJibkR5UVplLW3SAcwBQVVfeXFMTXpoV1FSNHFKVU5mZXd0dHJaWlMycHZaaGRpX09MN0hZcUxnSFZiMDlLdDdROUlMemNJNHlvSV9fdGJtNE1HWGRwQXpQRDZWQ2dCNzQ5c0ZhUFZXdVo1UTN6b3ZLQWJ2XzA3YWJwODhQR0pwbFJIcVFaWE9GeEx4WFZZbHgzeUFSREllbU1DYVl4SGp5cWlMZXRpa2l1TkNIbXVTd2ZPRy1BZXZvbkdqZGtQVmctSjF2U3dpMkpHWERVbWJCYm5EeVFaZS1t?oc=5",
+          "source": "Business Standard",
+          "thumbnail": "",
+          "meta": "23h ago"
+        },
+        {
+          "title": "“Game Changer”: SA Creators Share Massive App Features Users Should Try to Make Life Easier",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZVBOblNQeEFSQTl1VURPbE14MXF3aGNfb09VeGNZal8zbHNFR2ozaGFSRTlNWTU4Z0xpdkFSSHpyaUh0ZzAtRG9aU0RrR0gwQV8wWDhwRGlpOEpaWHVVQ21XSDRXeklrMjM1Z2pjeG9FajdVa2lPVEE3M1I2bllPYnIwNDA3SGZWOUo3THJqbDNULVBJbGtrMzdWNFExNk5oTWxSUUtsTWpWZw?oc=5",
+          "source": "Briefly News",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "WATCH VIRAL VIDEO: ‘Grout Bhar Denge’ – He Once Earned Just ₹500 a Day as a Tile Worker, Then One Instagram Reel Changed His Life Forever",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbTdIajdLSjl2dGZFcFR3Y0tYS05XbTJqTzZXaDVLNl82WkR4aDNWREtKQWR4ZTJqYjZTVUxrSzdWNGpJaE1paGVETENoTkxyYkUzcFZvU1pYWFBZZEVjcnNrcjBxcTJQTS1oMjc0OTNtRWJRQTc4eWpmOHNXMmFNUWg2cWlpeDZvUHJsYl9NNU5pMHAzT3ZQTkhic1h5djhHZDlqQXhPdHRMai1XaU1MdlJER0VNVzhaOUpWOE02ZnlxWlVjVEZfUnA2NnhsU3pUYmF6VXYyVnBhWnd5YmFqckE0MXMxWi0yME96bnBmWkljdkhUc2VUUHVLellRV05rcFRVSTdyZzdtX1dVLUFr0gGPAkFVX3lxTE1tN0hqN0tKOXZ0ZkVwVHdjS1hLTldtMmpPNldoNUs2XzZaRHhoM1ZES0pBZHhlMmpiNlNVTGtLN1Y0akloTWloZURMQ2hOTHJiRTNwVm9TWlhYUFlkRWNyc2tyMHFxMlBNLWgyNzQ5M21FYlFBNzh5amY4c1cyYU1RaDZxaWl4Nm9QcmxiX001TmkwcDNPdlBOSGJzWHl2OEdkOWpBeE90dExqLVdpTUx2UkRHRU1XOFo5SlY4TTZmeXFaVWNURl9ScDY2eGxTelRiYXpVdjJWcGFad3liYWpyQTQxczFaLTIwT3pucGZaSWN2SFRzZVRQdUt6WVFXTmtwVFVJN3JnN21fV1UtQWs?oc=5",
           "source": "The Sunday Guardian",
           "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "“So That’s Why Microsoft Was Down”: Office Uncle Nails Jason Derulo Chiko Dance Challenge",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObHhUUnZ5RW54VDlYMzNqVlNjU1pMLWFhbVY3TDFyX2NZQ3FaeHd3NVVQZGEwUnhpdDRjWFJKU3lUbzJBUHRyT0tNSTM3NGZqemZETkZYMFhJa3lDZC1Calc5UlUyUURVaTJuUUtmZHItU1NGZVpXaTEyUy1HclQwelhWY013R3RuejgzZWlIbk51bktSWFV6aE9tS091eWtNREtKaQ?oc=5",
+          "source": "Briefly News",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Instagram Launches Dedicated TV App in India; Reels, Stories to Stream on Big Screens",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbnZjdlNhY3FQU25PRHRXUzV2VWxWQ0tHa2puaVF0SVpOZ3dYTTJLTlM5aXJubDJyTDF6blYtMjFXbzVaXzQzQWFXeUF4ZVVDQU9raE1HRmhFT1dvSkxNTVhad056YWVlUVpvSEhMcVdiTkhPYlUtcEM1NXYxNEI2aEZIbHZBeXhXeTh5WEFtVVdySVJldktacUNPZ0xwSE05eTRmTXdfdlU4TE9OMXduaGV3?oc=5",
+          "source": "RTV English",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Trending Sigma Aura Flex Video Editing Tutorial | Instagram Viral Aura Flex Trend Editing in Flow Ai",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9YMjlONkdTMTROdTVzbXNpZE5qMnVYZ01UbGIyUlh5dVFhcGRmZEJJTlNEcjk3Ni1McVJRQVpLVVVuZw?oc=5",
+          "source": "YouTube",
+          "thumbnail": "",
           "meta": "2d ago"
         },
         {
-          "title": "Instagram Updates & News 2026",
+          "title": "Beyond the Binge: Why Netflix, Disney+ and Other Streamers Are Betting on Short-Form Entertainment",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ZVXV6QlJCdGhBc21OS2R5a0Q0V3pYRGtJNEV6YlZMTTQ0MEFuTldkdVowbUNSSXJHSkNyaDJLVkttYWxMOWhUWXhuRnl3UQ?oc=5",
-          "source": "Metricool",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQenBfVVJzcjduZk9yemVxbExfWU5NWHdsbk92UTFnVlVzRUFURDJTT3cwYVMxS3BMYm5sOXhxRHp6TWFqYmpSdEpEWUZzc1lfbjhJSjNpM1A5SkVZTTlYRGhMNlhtTGlpUW5JUms5czNCLTZSZlJiNXhEUE1JdHdiUGhzaEc3eWlYQUNZWjlmRkxXc1VVR0dyeTdyUmlIOGdNZFgxWUkwNDZkWTdWS0o1YVBRT1FVd0N5NlBNOTJIY2k3UzBrdWphTy1nRWdxN2J6?oc=5",
+          "source": "InsightTrendsWorld",
           "thumbnail": "",
-          "meta": "3d ago"
+          "meta": "2d ago"
         },
         {
-          "title": "8 Viral AI Photo Editing Trends (and Prompts) for ChatGPT, Gemini, and More",
+          "title": "Priyanka Chopra allegedly likes reel calling Ranbir Kapoor’s Ramayana potential flop, screenshot goes viral",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBVZVVFVHhWQ0VVeHpmU3JsTDZZaWFQXzFpa1JfOGxvU3F3MVc1VkM1Z3NVOFlhUHhCbG9yZ1U2cVNfNmN0TWJRaUlTenlLM0tqNXZ0V2pZUUUyUFNWMGM5OXdOaVd3QjhLX3hFWFgxSDN1WFdNbGJYRDY1a2p0VTA?oc=5",
-          "source": "TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeGlwQ1Byd1R0aVBYYlBQUUNKMlZtTFdoR2prd25TV1RPbThGaktKSFJjdnVUSWRSVlg5ZThaSkhnckRhRUV5aDlETHI3dHNKeU95TkVkV0lCSWlTSHpEaEVHUUYtUTVBMzVzV0Nsa2x6RzVsNHgyM21ocXRILWcwck9sNTZZU2lvSjdMODU5V2piLUJQWlVHRGtleVhnZDNnampGaUVvN3V3Y0Qt0gGyAUFVX3lxTFBWYldXU0FqaWR2QVJfVU5hQUQ1QjFQS1ZoajV6R1RQNVp1SGtmaHlEOE12d3RYek0wUXNTRWE4Q1ctSDJNQ2hRbjktekgzaFlHV0xXZ1VIbU1DQlE3RmdEVHJDZi15azIxZlpLS2pRaHJRUnUzc0ZmMmxzRnoyd3NzYXNzcW5ZQ2hTb3JiMWFIV0JxejNzWHJJaGVJNVItdktEYWhBVWhDakdrakNtRjFoYmc?oc=5",
+          "source": "News9live",
           "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Anu Malik Calls Viral ‘Batman’ Trend Around His 1999 Song Saajan Saajan ‘Surreal’",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc2l2TExEUFhrSDNXV202czVjRmtmN2Y2ckpOc2szUjhJZTBkZm9iTXBKeEhzVExNdVQ2ZzdlSTFseFZyYjdPcVk2MzVmOVlMN3BSZngxblRsZldaTkx3Mk5LUEh2amQta2xMWjBNQ1RFeUF0MWZPY291VmgwWWhTSzZYYllITGVTaEVURzJhQWpYNmdMdDJPMGx0M1lsaldRLWdLRWlueTEwa2ZRWFRGX2ZEN19jc3V5aVpQcF82T0ZUUdIBzwFBVV95cUxNSUJvM0xJXzRTa3RUSmtob3JFUVdQWmVXYUJJTTgtM01rRTlyWnlVa2tacHNfZ0RVVHVITEtrc185QmxiODdpZWZlWUdSY1FMeGJPSl9haUtUbTZDVDhvYjJGdGk5MXdQU1UzS1FLM1RqTngyb1RsT2FSSTBQUkxBdmhNQV8zUzZzWkFaaG92RUF6TElPaHlHSEx5SWdWVE1FTFRjVlJ2LWotMEt1b1B2b3pIX1VuUjNkUGo4Z013ckQ5Q09qRW9zS1poeWw3dUE?oc=5",
-          "source": "Outlook India",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "ABS-CBN News. . Davao Conyo, content creator from the Philippines, joins other creators from Southeast Asia at the media roundtable ahead of the TikTok Awards 2026 event in Bali, Indonesia. #SelfiePatrol | via MJ Felipe, ABS-CBN News",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS2g4UFVxTWYwdU04YkxRdWxUM2xaWlhta2o1REV0YVdoT09FZUtFMlNXTEVVOVdoaHJreS1iSTZRc2xTdVJxQVlkUFkxQV9mMFp2SlpvMDJrVHZ0cG1ldjFHNGlSNFBvc19jeXlXQlhiTENJUndaUE1XZjZValRMQ0hBalJmV18zZTdKVVREb0JaNjBtb1VIcjVhMDhJaW5wUERxZWh0aHVDLVNCdXhWd2w1X0NtUWNuQ2VjM0ZQRG5xNTE1eHB0dDdFOTduNlViWUZ6QnB1VVg?oc=5",
-          "source": "Facebook",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Anu Malik Reacts As Sajan Sajan Goes Viral With Desi Batman Reels: No One Reached Out",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTHpiNW10am9XYlRDNTBKQjhiV015WnJmNC0tNWJpWDFtZ0VuUnFkUi1VckNFYUxZZzJKRmFON1VXa0IwdVotVktTTFdmLUJDZWVrTWJFWWtaT3Z3WGpxSElIbVF6RnE1Qm14R09sWEQ1ZUV1Y251UUozSWxqRjFKYlBjaUNYd181OTFnT0R2NndwTWtHMFdRU3ZtRzdTUjRUaXJ5ckhodU5Fc3JlWEVUc2syVVVsM0F2NExzdWxMbkY5bGpvSHZTS2VpWjlkN0ZDRG9nRTI2cmotMUtzQ3pEU3ZR0gHnAUFVX3lxTE03NGVxdTF4TGp3RFByeEY3UzRONE5zMENfdGlLcC1sTkZqZVBpYlY3MVNCVkxYUXNvdng4RHBMTjJFQWRIRThUTEpaUEg5UHFweVZuQ2Zyam9xLXlLbnlMNHktY1BISEpZRWFjVlBIWUF3QjNvSENKcXppQnJOc1ZoeS1SY19yT1dqYW5vdGNpR1FaaDNfc3Ewd3RqTk9jc0hSVmFnb19qZHFzOExwWjR2TTgyOV9zNnY5NzFVRDQtdTlYZENKOGlCSURkdEdHZEp3ZFh3RGtRSlFwRHlUTTI2b3dFZkRkSQ?oc=5",
-          "source": "Times Now",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Samay Raina Makes YouTube History, Becomes First Creator Worldwide To Cross 1 Mn Channel Members",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPSHVhMUxxOVc1WE5QODVwcmJhb2lhX1laTl9DWHMzb1lNWE1MREJyV18tU0xQU1NxY1FjOFI4elRDQVduMXR2cGpiOFFJZW9aN190eE5rQ2ZPRGtEckpQNVpsc3FtZlJBbWhUU2I2WVdBcmZoaTJsaEliSVFBR2w1NldvTHNERjdlVWJOOWozQWU3a2d5NTlLdnVNRWppUWh5Qk1RdXdodE90XzNLOTZEVHRsQ1h6aG83THZEaVZEbW1fZWlDeFFuZWVfU19FMlpSQUloMTlSeUt4TFIzN2pIbXNFdTJZdXJkTm9IQVpyR003M3RrSmNRSXZQTkt1LXdLM0x6ODg2a1HSAY4CQVVfeXFMTk5NdzlrU3hoZ0xaTlZPeG80TWtGZDNsYV95Rm0za0dJSnNFM3FiNGhXay1oenNFTGFVTDZqRVd0VzRxM1Jsa1ZoWmlFTnRhWG4wVTl5RDVDTXk1MjZPaThKemxIWnFRM3VCTl9XdzczeTRERmJiclpIc0NQM05TX0FCU3JtYVNjRENsZEZOZUN0YWg4LTBINjVqNGhJRFpQN3BLa0F1UHoyaW5YYTk4M29qZmEzNERxNjI0bmFLNkI3SU1oZ0NjSktUWVRmbm1KYmFUQ1AxUEtmY29SdGtCdDVXVWVNb0NmeDFuQjBqNVBOLS1iUjFCemQ0NDdoMXJWMnY2QTM4aE5nakpDdHlB?oc=5",
-          "source": "ABP Live English",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "E-Motorad teams up with 'Desi Batman' creator as AI reels go viral",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTkhBcERpaEdMQThaSlpsb1VUNTZRQVlXUjktdzRKSE5STUJQd2VBTFlQdVJ1Rm52b0JGVmJWcDRFY3I4Sk9QclBoWkV6LUJwRUxfdktuZUttZHhQaFNocGVvOVd4UEd2c2cxTkE3UEdlSWIxVThwVHpZbjNCWTJycXlkTkN6b19ZYVVFX0htNzNYN0pURUhxTEtJTHVib0ZGOE4xQU5XWUY1UDFFY1R0azFaaw?oc=5",
-          "source": "afaqs!",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Shah Rukh Khan Sends Defamation Notice to Creator Suvigya Sharma Over Viral Anant Ambani Reel",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYjgzMUhETEZYQkRuNjRQNG5VOHV0WHNuek5HV3E0b01aVVVsOW1nTVAtV0wwTGVxblJKamtsUUhYTG5mZEI1LTZvemJNcVI5aXdsQVZRTElFWDlFUUlSdWlGVFpEbWlaYkFqOVcwNVkzR2puUWJ6Yko0OEIwck9LWUYzazFUQlNQUHMtTUEwQ2g2UXhvV1A0?oc=5",
-          "source": "theopenpress.in",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "What Is a Card Rip? Pack Rips vs Card Breaks Explained - Everything",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4zdjdBd1NWUWFKR3czSjFJczhXVTNGM0pJbGF2LWxlZW1yMVU1TFpoN1FKczJXS3BJZUR6Y2NsaUxXQm9zQi1nY29FaHNXaEcxb2l4bWdBaw?oc=5",
-          "source": "Everything-PR",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Shah Rukh Khan's legal team denies sending legal notice to influencer over viral reel",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOekY3TFFNRWRVbnA1dC10dEh0UXpTc1h1Sm5lNnJHNmw4RUZZYktZblk4NkNrX1BWYWtUdGNkdWVQSVEzSWhiUHd6UWpiaml0YU5KeFItVWFTMWFmbUFmRTFsZXRqSTV4Z3Q3anZaOVh6ZllEaUJURGNLT1RWTXVyRE0yWDdaZlJXUWNKRXpVYWlYRWpFRnUwYWxpSXRkZmZtamk2YlVnUVV4VldnUERoRVJkQ3U5c2pBWlo3TDNpVng2VjkzSWJvZEZNMWQydjA1Y3lxRFVvT25pb3hMOFN6RmpCTnQwX3Fo?oc=5",
-          "source": "ANI News",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Content creator claims Shah Rukh sent legal notice: Asks him to remove Instagram reel related to Anant Amba...",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkZBN0p2bHNLblU4OVdnRGdhNVNXSjJTVGY2QUktNHRNYUxzQUxIUFcyQVpBV0hkVlpfQ3BZVHlTRTBqbVBWcnM5Q1ZRUko5dTJMZmpXbFduTXhxeFNIQjlKN2Vya0RQd1FFY3h3Uy1XY2FxUlRFRUVKdjgwQ0k2QVg0cDBmTFFHSWhZQ1k1elpKdHhIblZYQkNiWk9iSm43TUZSUUdidmwzekVfU1VFTmlZSmxycWF0WS05T1h30gHDAUFVX3lxTE9TTU1haTdPNzQzV3NMY3NuZ1ptOHFWaDVHeFlwS19aakF4X1EyV0kweF9WWW40TkVqOWUwTnktUEk4ZjNYNXhxMnFhTUpZdUUwdzhmbVA5YUJHRzhOMEJmcnV1TG0xUjBjTE9mdHZ4TVBsRnNoeGxOSkJubWZrSVR4RnV5dG9zNEZXVXlJUndNRXF0M1BKZkZqSTdjZzAxd2hPZkNLa1B2RWd4a0VQYmFVWnA0NjhHQUxRZ09PZUdmYklaZw?oc=5",
-          "source": "Bhaskar English",
-          "thumbnail": "",
-          "meta": "3d ago"
+          "meta": "2d ago"
         }
       ]
     },
@@ -306,36 +306,108 @@
       "label": "Viral sounds & songs in content",
       "items": [
         {
+          "title": "Review: Viral single Stop the Wedding! breaks societal expectations",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTGkwbGFjMHV2UkxfX01qbW5ZZjVKcHdyaG5tNTFxSVZvblpXSDFFc1J6am40RGYxbk55ejJIRE9qeVZHNnhIc1Bib3BjZHI5cmU5UXRZbGMzSzNIMGNvdDBNNjgwd3l6YjhUN21Ha29rdkNmbkctdTY4V0pnR3hYMm5ZeGY?oc=5",
+          "source": "Voice Magazine",
+          "thumbnail": "",
+          "meta": "just now"
+        },
+        {
+          "title": "‘The Voice’ live show recap: Top 8 goes viral for TikTok Night",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ0pUTEM0YzVud3l0Rnl2aHRlQ2dJU1B4Y0dmbkZHNnJKS19XMFNrU0Y4cFVMUDQ3aXo0NG9hSm5kbDRWYU5WWlVVb3hQaHRXYnBUbDIzaVFjcENINFdkWVRmSGFXWElIVzVnR2Z5MlAyUnFWazlKamRRQlBYdjdxOXQ5SmhiUTV3Q1FJc3dVdVJ0MllCY19FVUlpZ2UyQ3Y5TzR3Vg?oc=5",
+          "source": "Gold Derby",
+          "thumbnail": "",
+          "meta": "4h ago"
+        },
+        {
+          "title": "Jamie Miller Is Bringing ‘Babydoll’ to “The Voice”’s TikTok Night (Exclusive)",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTWRyZkI3ZXk3elE5bWR6Nm5HRk1QVTZFS01CZFZDMGVLMF9EM1ktQS1qUDU5T3N5emNvWXZmSVVrZEk1T3ctSzh1cHVFbEp4VEkzNU1KVE51MEZTcU5MQzhLWFBxZi0zdFZxYlh5bHVQd055SHF0NmFQeTlGc0FTbkxpSl8wSEU?oc=5",
+          "source": "AOL.com",
+          "thumbnail": "",
+          "meta": "8h ago"
+        },
+        {
+          "title": "‘He Wanna Pay Full Price’: SNL’s ‘Bubu Mobile’ Is a Viral Hit, From TikTok to the NFL",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSU5ya3praG1CaFVsaXp2MUVEZVp4T3E3UVptSVpOWkhNWm5mbWV6Z3hkdVpSQ3hwVDdJSW0zYnV2bVRJeUczUlpQenZ1Zzg3dTl4enlEaktKNGJFUmQzTkplMjNvRHl6RGdpODlJVEdpdEwxVk85U3BkWUlnU1Biag?oc=5",
+          "source": "LateNighter",
+          "thumbnail": "",
+          "meta": "9h ago"
+        },
+        {
+          "title": "‘DWTS’ pro Rylee Arnold reveals she and boyfriend Walker Lyons have broken up after 2 years of dating, shares reason for split",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUVJvZVlSem9aYjlZY1JJcWN4RmhselkxaG95VGtPZExxX3R1YmE0NkFBd29xWHpza3VzencwbV94Q1ZwWkdDbDFwZWRwY0FyczZDVkoyNDhnWTlLd01RZmdIREFBMkNSdHpIc0xtOV9ibGh3ZnNxU2VhN2E3WjJEMzVMdHhCR2VoOXVMLXhQNy1vVkkwRmp4cVpJZnMzUW5RT3lEWVg1aFlEVlZkWDFvamM0dmJ5RFd3MXEzbUh1cXpCVzZ5bm5RbFhmWFF3blFlcnJmRGNUZGlpYlpFWGw1QkRpZDhXTzVoTFlWSTNQRkNTX0xqbDV3b3hURUd6dw?oc=5",
+          "source": "Page Six",
+          "thumbnail": "",
+          "meta": "9h ago"
+        },
+        {
+          "title": "What Is the “My Moon My Man” TikTok Trend? Feist, FINNEAS and the Song Taking Over Couples’ Feeds",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jeEpGZWNDcWhVRGFpRW5YbXEwX2plRHJPZThJbVFtN3BBTFRaUjQyXzAyVnh4Zzcta0hPaUdlT2JvWDBqM05pMUthQjhkVTQxSERmUmliSEZSTlUxUUJRNmZDQTV5TVFZUlFwR2Jn?oc=5",
+          "source": "Neon Music",
+          "thumbnail": "",
+          "meta": "14h ago"
+        },
+        {
+          "title": "JoJo Siwa's ex Kath Ebbs post series of cryptic videos following Chris Hughes split",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMlhpWThFMlJyVXB2bEVJTlZqX21KVnlfeDhJQzZZVXhDUGxwWmJoc0RJVWF5WGpDY0IycWwtRXhKTjg1d0lnWm9IWndRRGY0Y29YVnExQ0IzakRQV3FnV3FvR3VBaU5LYnV1QWNVTC1wekJNQ2tqNHJ1TTdqQTBWTTBYYWtaYUI1bmhKdXlfSkJCS3pNNlBtay0td2JsTkktaWNxN3h5cnRoZw?oc=5",
+          "source": "LADbible",
+          "thumbnail": "",
+          "meta": "14h ago"
+        },
+        {
           "title": "Filipino Priests Dance Their Way Through Assembly",
           "subtitle": "",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeExreHFQSGVMWWNrVnlGemRPcDlMdXVZS2VtcEVGNnZON0RFTHpUSW1DUGI5UjVUWGRVVkE2c1hwMzlKWlpLYnVTam0wT1liaGRVY0RyX05tbTgtdnNpNVpmYWVOQVBXR1dpRDdLRjFZZDc2RjRUVnI1TmJzM2VJRTk5Mm1uS0NvNDExUUJnZ1dKTG1Jc19RbV9n?oc=5",
           "source": "Wisevoter",
           "thumbnail": "",
-          "meta": "1h ago"
+          "meta": "18h ago"
         },
         {
-          "title": "Here's what's up with the 'love, I know' song on TikTok",
+          "title": "US Filipino priests have a message for the church. It involves dancing.",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yY0RoUUlEWk9lRzNmeGlqUjR0R1hiaTJ1eC14VERXUHg1LTc3YUpZeFhyS3RsdU9TZVhOdEpjejdRSUVJNVFTTklybTlmVkJfYmhuOGFYMmUtMzkxS2ktUURmLWgxODA0eGk0dEcyek1QQU5H?oc=5",
-          "source": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZHU1bnM3U3Bnd2NTNHU3bVRtZ3FlT0J3bEZuZFdMS3BCWkw5aENrM2JFOWxjWkMwRDl6ajVIVzdYV3F6VVkxNXVfcW5GaXpKaWk2NTVsQmt2RndsakpYQV96MHQtOU11blc0QmlWQkNBdWJhckdjczI5dDExUEM2LTdhZEpoOWh6UVZtLTNOMTI4aTFS?oc=5",
+          "source": "National Catholic Reporter",
           "thumbnail": "",
-          "meta": "3h ago"
+          "meta": "19h ago"
         },
         {
-          "title": "TikTok's 'Google Maps Girl' trend has us lost and strutting to Charli xcx",
+          "title": "SALAMAT, 'ANGKOL CHARLIE' After Filipino netizens filled his TikTok comment sections with random conversations and jokes, including Bisaya exchanges, American singer-songwriter Charlie Puth responded by posting a piano cover of Lola Amour’s hit son",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE52YXcwcXAwRi1TTXVwLXdzdmx2ZE1lQWFVbWctMmU1XzZtQVN5Q2t6WFJOTWpXYW1jRkJZUmNZS2QzUU5UUkdWVU9STEVxdllOZHlTZy1fNTY1dVNMb25zZmZFalNMNFh5NEE?oc=5",
-          "source": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZnhBems0aGxNS3YySVBDX2YwZGZTYTlMdkNGakdwdWRKRC1BRXNndEs1dS03MTM1bWFnQklkOWRMUzJqX2V0b29heUZSR093b1VGbGpIejhEZ3RzU1BsLUpmUEU3czdKWFNKdFIwT2ZJb3RaZGl3VE9rRURWREVxRE12OHgzbVFHLV9tMzRfM282SlFBbTZiT25XT3hxSWhheGNnQmV2LVlrRnhzMXd6QXM1bW9CeXdjdFBCTTVLTUdtRE1Xdmh4cU5NdTA1VE4tcTVVQ1NpVXFyMWRGQVRZ?oc=5",
+          "source": "Facebook",
           "thumbnail": "",
-          "meta": "3h ago"
+          "meta": "20h ago"
         },
         {
-          "title": "Jason Derulo, DJ Goja And Melody Bring Three Continents Together On “Mi Chico”",
+          "title": "CHARLIE PUTH IS FINALLY PLAYING ALONG WITH THE FILIPINO HUMOR 😂🇵🇭 After Filipino netizens flooded his TikTok comment sections with random conversations and jokes, including exchanges in Bisaya, the American singer-songwriter posted a pian",
           "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3R4SW5uZmlZbUZ1enY3YkpiNXZOQ2lYU2NtOW9JQnV3NUp0bWRCUmc4czgzY0xKQjllTGItd3RpMmxoVTFKcXZadEd0RlZLUjFaQXk1WlZVNnBlOHIzaE1Ca0VlUFAwUThxZGJLTHVjTVo4TEstVHc4TWxqVTN1WWNiLVhEamtScmtmVExPak1sMjUyWTBXaFlkQ2UzOE04dllqNUJsWEtJbDN3ZmtpQjlmU2J1NE0x?oc=5",
-          "source": "That Eric Alper",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNmpnalg5TjZkZV9fTkRpTWU5eHJ2VFhxX09zT2Zjbk9Eemp4RXlZTVNLX29KVGwybGprc3pseEc5cnNXRG5vTnp3WW5ib1VVTlNCck14amVSbFg5OHBHV01jSzVMMG9fRWJsNDMxZXc1OTFvVjFOUjBkb0hHUG85amk3Mk1ZQUlUbTd5TDYzb0RId1Z4N25ZRHJMNkZxcGw0SnZkTG5uMjFzcjVVWW5qQ3lUQ0lCdXVlcWExR2YzUEc3T1ljdDV0WER3MG1QYndUYjFj?oc=5",
+          "source": "Facebook",
           "thumbnail": "",
-          "meta": "11h ago"
+          "meta": "22h ago"
+        },
+        {
+          "title": "Why Viral Music Metrics Miss Quiet US Fans",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVTEtbVZPSjR0LUZsR3pVZzdnWWRqTzA5M0ZiRk1TV2pqeUhzWnFhNEhWZXdNZmpHTXBScmtfMVllZ2JvdEpVMjBNUlBna3cyb21yb1pta3NsY1B6cU5qUjRmQngwUkplcXVXeUNQcmxHTDJrZWpRYS1TT1hLOXhOeGsxc05BSWJw?oc=5",
+          "source": "InterSpace Music Distribution",
+          "thumbnail": "",
+          "meta": "1d ago"
+        },
+        {
+          "title": "Jamie Miller – Babydoll",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBELVJiamtEdE5wbWFaS0g2c2lOSV9saUFwcy0tZld2R21VTktuVEdCRHNfc3FsdDdzVk9kODBIQ19ubjFLVFZfd2dMTG5reXB5ZkJDWktwMFMyMzdRR3hFUUt4bTBQbXBtY2c?oc=5",
+          "source": "Voxtrendy",
+          "thumbnail": "",
+          "meta": "1d ago"
         },
         {
           "title": "'Skeurhom' sensation: How a local youth dance craze is uniting communities and taking Mzansi to the world",
@@ -343,7 +415,7 @@
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUE1nNHVleWtkQ2tObDVTTnYzMTJKUnU1dGVJa0lPdkYzSGVjRmJPeUNVc3lwUTRyX25Jek1zV1hOeW1sRHhkSDVlWVh1X1FEcXJrQlJORFJDXzFfNENqNE1fMEtpaTNMWDlWS1g0bm92OTFjdXhRNTVsTnVYN0FEVDBXLTZfQ1lsVXQ1RHJJSGNGaHprbXowdzEtQnAwWW5XbUtjUkw0ODVjVFdtZGVuQVZlRWh4ejlwVDVQNVFWYnV0Y1FxZWtseEZIYzU1SEs0SmJBX1hURQ?oc=5",
           "source": "Bona Magazine",
           "thumbnail": "",
-          "meta": "23h ago"
+          "meta": "1d ago"
         },
         {
           "title": "Moving Past Dancing Viral Videos on TikTok: A Driving Force for Culture and Media in LATAM",
@@ -351,7 +423,7 @@
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUEVsWWZiZk90WVZLNWxoM2RNeVYtUlBZWmhFSERpcWFzUUxHaHNhRHFzb3l2ZU5rcWlhOEh4NTFrbTFzTjNmMzlWUzQydnc5bkU2S3RXNXdaUllPTlVXbUNPY3BNb3FuOE1zTlRVdHhuM3VIcW5ZSmE4YXNISFI5eE1GcEVMZzV2WjlvcWk2Um16cGVHSGZ6cHN3eDMtUDlJZ0NQaDg4WDljeUJHNng4RDlhckFOSVlXX0hPek9NX0JlWXVnNFNJbkp3?oc=5",
           "source": "LatinAmerican Post",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
         },
         {
           "title": "Severina and Italiana: the viral TikTok dance challenge",
@@ -359,7 +431,15 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSDBVTjR4ZDlmWExJTnpQNG96VF9XNzFMU0hGTHBKclAxUkFHbkJfc2tzaDVYWXR5N09GRzg4emxONlQwRHNQMUVMV2cyYkhseDBSMGowX2V1RG8xUmpjblE1NzNDaWY2ZW9hdDRmZjRTZHJJcHRPeEczYkZpWTJnTWYyRG9RNjN3dndkTlVSaW9nOVRsWXRsS25Tb2ZPbU40ZWZfQmxNeVRGbEMyUTdjTjR4RUJvSjlqdjljN1VIYlYyQQ?oc=5",
           "source": "KarloBag.eu",
           "thumbnail": "",
-          "meta": "1d ago"
+          "meta": "2d ago"
+        },
+        {
+          "title": "Bigg Benny – TSOVAAA [Remix] Ft. Djimetta & Kiba The Seven",
+          "subtitle": "",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeGR2QUNMdjBpSXZISDBDM0JhSDVGckNtbGwxNHExRWRYX29KQ3BLY2tZMDFDMDBDVkQwak00Z2lTRVR4QUNqdml6cElzRzJ1alNsaGtPQ1FudVV5b3V5ZkRLelhXT3FmcGVqa25zWVlnNVpwNHNsMmVfQXgyNlRJbnVIcVExTjBEdy0waW03anBZZw?oc=5",
+          "source": "Voxtrendy",
+          "thumbnail": "",
+          "meta": "2d ago"
         },
         {
           "title": "Garzali Miko - Mai Sona | MP3 Download",
@@ -367,87 +447,7 @@
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9mWGw1SUlpNzlmUnFaV2syNjRJMUlEQ1FOY09jbjEzTUFVWGNraHozUVczQU9MZWJJSldMeEZZNXVubGVBVWJMZ2lJNzhVajcyd3hNd0ZGUnp3ZmRkb0QwVWwzNkQ?oc=5",
           "source": "Voxtrendy",
           "thumbnail": "",
-          "meta": "1d ago"
-        },
-        {
-          "title": "Zbee – Wassup In A Minute What’s Up (jersey remix)",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNmozZy1hRXNwb2RkbXlHQ0FBRldiWGMtOEkzZzhiUFJSSWJNUkdPaExTaEtUWk1yRlg2cGV2dFlDTmNCcVdOYkUycWJLMnduQlo4OHEyWWFSZk10MDhvQmRSVXA3TGJWQnFOajlYUkt6b3ZqSi1yWUtqbXl3d3dMX2tDdkJzb2JfY3c?oc=5",
-          "source": "TrendyHipHop",
-          "thumbnail": "",
-          "meta": "1d ago"
-        },
-        {
-          "title": "How to Download TikTok Videos and Sounds on Tiktokio",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CbEVoNUtDaXROZ0lMX1p1Rkx4LXh0VUU5dlVFanpaNFA0QVJTb3I0UURxOTlwQjZoemtqd2NIaG9hZy1rTjI5WUpTNDlrM21NeWJySA?oc=5",
-          "source": "VCGamers",
-          "thumbnail": "",
-          "meta": "1d ago"
-        },
-        {
-          "title": "Pierce the Veil: Why TikTok Is Turning Established Music Into New-Generation Hits",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbEowSW96OXMtN3NTdV9BdFJFc2ZjZUhjM2ZqRHN6b3U4OTQ0eVAzWWtFcC04bDh3NXJQVkdwdC02UDBjeHlObXVLZktBVFMxTDdDXzJpQUs5NEVna2dhLWZ2WUZJYjNxZ3dPTnppSlEtUFRjdGM4QVE0THR3ZlZiSlZNMG1laTNIbTREV1ByeUtqV2ludU1Td2JJTFE1Znhobjd1Tzk2c215LWtIeGQ2cDRfQlc2ZnZnZU91Ng?oc=5",
-          "source": "InsightTrendsWorld",
-          "thumbnail": "",
           "meta": "2d ago"
-        },
-        {
-          "title": "Five beautiful songs that took 50 years to be appreciated",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbElrVU41RHR2VkVvLUJWOUlILVJqa3hfNzRwR1ZzU3llMVR0dmlLYzJYM213UXB0QkN4WndzRU9EeG43MzN4MFpHZzBHSlZLcU1zaUtrVHNQV2NCZnJLUkpTZVcyYUxJd3BQZXJpX0RJZ1lCZTVzM29Va1YzUU5uWXRkT1lZYmdVT1E?oc=5",
-          "source": "Far Out Magazine",
-          "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "A 2000s Emo Band Just Found a Massive New Audience, and TikTok Helped Add 113 Million Streams",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSk0wTnZTSkxsSkdyc1FFMGtMNGNUSDE2cHZnVDUwUE9NYktiTHJKbkVER0FYcHpjRlVpNnM2UG1uUVRTUEoyOG9pLUxFWlVTRWtoTWppQ2xDNk5UN0dJODlraUNWTHg1Z2tvdVZTVlJxTEwwVmNoNlE0ZWExLU1SNG1FVUI3UzQxQjJqaFZfRGhXd09vSjdyUjFEUElMalVsYTBsM0R6TW04MkdheF9SME9vNU54eEZ2bXRDMDBxYUNzMEk?oc=5",
-          "source": "VICE",
-          "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "“Bomboclaat!” A viral video sparks political backlash in the United Kingdom",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaHpHZ3g0WkhHWndFM083RDdqdkNhUzFUSGUyNnRUTi05OEhBZ3RUTHRQOWI2T19yM2lDNE9OTXMxdnNTQ3dYcmZyRlpJcS1WdkdVQXdiMlAzckFQTWU5Q3lqT3Y4QXF5OFFZNWJtMVpwbl84V243S3B5WERoXzlsNmRjY2RINWxqODAydXpFSEZYMDV0dUxDQzhBdDByOEg5VVVUMjJYM1VvcmdNR0NJ?oc=5",
-          "source": "The Brandon Gonez Show",
-          "thumbnail": "",
-          "meta": "2d ago"
-        },
-        {
-          "title": "Why a chicken nugget song has kicked up a political storm in the UK",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPQk55VEZnZ3Nndjh5eXRDNkZMY1NNZ0JFeHhTVVJIeFZEZWZNMTJ2TklyQXRDd0lWQUtjckU3Z3hpY09vaWJLOS1jV2ZUYlNPX1B1M0gzUzlSc0E4LWRGbDV4OUhrNzdZal9BWTYtaXY3UDZSTk9FN3M0S1Z4cm5wR083dDkxMVdtU0dNZUJDeE1CMVFCNVMyTDQ0bElxdnVTSlo4NHJnX19ZdFpjVWcyLVNR0gG3AUFVX3lxTE1DbXdBY1R5VE0yOFlZbXF3UzBCVi12QzdfMWRfNWpNaDdWU2I4UGtQdGhuaGJES21iQkxlTlN3cmZUdEJBS0YzUmY2UElLMXVyeS0tR1dYSEIxTEtqZ1FXU1RPSWFQSTh0TGQ0UkVpd0pRb1hfVUZla2dlR0o0UFJ0d2ZaSVItV19ncllqVDlNeUVjZUp4aXBOUDZBNzN3SExlMUthODJuVTFCaE4wUS0yZ2x4aVJUOA?oc=5",
-          "source": "Firstpost",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "TikTok AI Voice: How to Use Text to Speech (2027)",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13S180eE1mNzZxc25xcHlZdkZ4dUpXX29QVms4N1RMc2E2enlMdVlPeVN1VE10dF9LQ0pLQ0QzZHpnZHV4SGx2eU11a1BWRlQyUHRiRnY2a1llWDQ?oc=5",
-          "source": "Shopify",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "Chicken nuggets: is response to viral clip a storm in a takeaway carton, or ‘the British pizzagate’?",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNV1VmRkhuSGVQUkNyeXdQWmhIZmExclpKQmd4T29qeHp1dmh3M2U5R1VUX1NfT1NaMGplR2F4S2U4VVhGb3ppb3NFdzZXYlhObmhoS1N1eHZleEN0bnNGaXN0S2MtTF9nbzF6a1ozYXYtbXFqMGVfTjVVeUdITWd3NnpQeDRheG5jb1c1NHViZDU3c0V6UFotdkxCTmtveFVUZFVtWEFpRTNfWUhzSVY0eTZuV25LUlJFcExYWHlON2pfMGYxZ2N3NUg5YkVLdU1lV0FMVHpjVkY?oc=5",
-          "source": "The Guardian",
-          "thumbnail": "",
-          "meta": "3d ago"
-        },
-        {
-          "title": "What is TikTok’s viral ‘upside-down smile’ trend?",
-          "subtitle": "",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQaHBoUDN5d2JoVDFZVFktcl9PR18zaXoxbVpwdk9VdTNCc19SQWhSX1NOUll5eUt6Yy1pTFpQenJkU3g3T205QkpsNENNMjY0NUZzUHVFeDJGRXRVSy1FSlJ3YmdiSXlhZlRqRmwyc3JMYjYxdnF3SjdQMzR6M195cTF6ZUdUTkZ0eTc4WDF3?oc=5",
-          "source": "Dexerto",
-          "thumbnail": "",
-          "meta": "3d ago"
         }
       ]
     }

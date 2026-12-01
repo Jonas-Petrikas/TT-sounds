@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-11-30T11:42:30.416959+00:00",
+  "scraped_at": "2026-12-01T04:44:47.889917+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 12,
+  "count": 15,
   "lenses": [
     {
       "period_days": 7,
@@ -88,6 +88,18 @@
     },
     {
       "rank": 2,
+      "title": "Early Under New Beginnings",
+      "artist": "Violet of Fiction",
+      "clip_id": "7710264210790385715",
+      "tiktok_uses": 339000,
+      "tiktok_uses_24h": 67633,
+      "tiktok_link": "https://www.tiktok.com/music/-7710264210790385715",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/c4/c40091d76db454ef85985120a996afd30d635655eb87b07503a2f3425ad5affb.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/violet-of-fiction-early-under-new-beginnings_7710264210790385715"
+    },
+    {
+      "rank": 3,
       "title": "Original audio",
       "artist": "by Mr Eazi",
       "clip_id": "7700618696846314262",
@@ -99,7 +111,7 @@
       "tokchart_url": "https://tokchart.com/sounds/glucose-popci-original-sound-mreazi_7700618696846314262"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Original audio",
       "artist": "",
       "clip_id": "7709241492145752845",
@@ -111,7 +123,7 @@
       "tokchart_url": "https://tokchart.com/sounds/original-sound-harperrosee24_7709241492145752845"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Late-night solitude piano Chopin",
       "artist": "Sebastian Ardent",
       "clip_id": "7706558738953996297",
@@ -123,7 +135,7 @@
       "tokchart_url": "https://tokchart.com/sounds/sebastian-ardent-late-night-solitude-piano-chopin_7706558738953996297"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "title": "Original audio",
       "artist": "by DJVICTOR506_OFICIAL🇨🇷",
       "clip_id": "7508835123119311621",
@@ -135,7 +147,7 @@
       "tokchart_url": "https://tokchart.com/sounds/djvictor506plena-original-sound-djvictor506-oficial_7508835123119311621"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "Original audio",
       "artist": "by Jr Stit",
       "clip_id": "7710235996054375200",
@@ -147,7 +159,7 @@
       "tokchart_url": "https://tokchart.com/sounds/jr-stit-original-sound-jrstit_7710235996054375200"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Scorch Ring",
       "artist": "Pigeon Tracks",
       "clip_id": "7649317552104065034",
@@ -157,6 +169,30 @@
       "cover": "https://assets.tokchart.com/images/sounds_data/cover/b6/b67441b361a5938aca94389dee9e0da05216990c906f9e06152e9de4c00c7540.webp",
       "period_days": 30,
       "tokchart_url": "https://tokchart.com/sounds/pigeon-tracks-scorch-ring_7649317552104065034"
+    },
+    {
+      "rank": 9,
+      "title": "Original audio",
+      "artist": "by katie 𑄝੭",
+      "clip_id": "7703469329697770253",
+      "tiktok_uses": 123000,
+      "tiktok_uses_24h": 27500,
+      "tiktok_link": "https://www.tiktok.com/music/-7703469329697770253",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/87/87e94ad3db06c5e308ebbe8642255fa3760ccb71989b109f8894045a8a81f2cc.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/katie-c-original-sound-hamstergirlchan_7703469329697770253"
+    },
+    {
+      "rank": 10,
+      "title": "Original audio",
+      "artist": "by شیر کہتے ہیں 🔥",
+      "clip_id": "7709909460262964020",
+      "tiktok_uses": 184000,
+      "tiktok_uses_24h": 17367,
+      "tiktok_link": "https://www.tiktok.com/music/-7709909460262964020",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/16/161626b0607592ca6c86a197720f99fa087deb5d12fb54060b5e0fa79ce7b4bf.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/shyr-kt-y-original-sound-ali-saith474_7709909460262964020"
     }
   ]
 }
