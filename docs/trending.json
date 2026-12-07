@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-06T21:54:52.718072+00:00",
+  "scraped_at": "2026-12-07T03:32:41.936341+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 15,
+  "count": 16,
   "lenses": [
     {
       "period_days": 7,
@@ -193,6 +193,18 @@
       "cover": "https://p16-common.tiktokcdn-us.com/tos-alisg-v-2774/oQfT9V1VMAKEAMAY9BDMAeIffIAfwTMkUFErFS~tplv-tiktokx-cropcenter:88:88.jpeg?dr=9584&t=4d5b0474&ps=933b5bde&shp=08d74b56&shcp=d05b14bd&idc=useast5",
       "period_days": 30,
       "tokchart_url": "https://tokchart.com/sounds/bobby-helms-jingle-bell-rock_6814378818761918465"
+    },
+    {
+      "rank": 10,
+      "title": "Original audio",
+      "artist": "",
+      "clip_id": "7569985736587004703",
+      "tiktok_uses": 121000,
+      "tiktok_uses_24h": 11200,
+      "tiktok_link": "https://www.tiktok.com/music/-7569985736587004703",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/f1/f125f945442cc7faf43d6d34ebe36e457729fc175ce0c2be58841040dca5f15b.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/original-sound-feelyourpulse_7569985736587004703"
     }
   ]
 }
