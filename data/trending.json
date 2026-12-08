@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-08T07:45:05.746196+00:00",
+  "scraped_at": "2026-12-08T21:58:38.593924+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 17,
+  "count": 7,
   "lenses": [
     {
       "period_days": 7,
@@ -97,126 +97,6 @@
       "cover": "https://assets.tokchart.com/images/sounds_data/cover/ab/ab197276dad3a0e62d83d748ed6e0fece6fe9541dd88da75e5856e1f1ce499ab.webp",
       "period_days": 7,
       "tokchart_url": "https://tokchart.com/sounds/original-sound-eveexzd_7443997443133213495"
-    },
-    {
-      "rank": 1,
-      "title": "Christmas",
-      "artist": "Axby",
-      "clip_id": "7552183815725877265",
-      "tiktok_uses": 1000000,
-      "tiktok_uses_24h": 79597,
-      "tiktok_link": "https://www.tiktok.com/music/-7552183815725877265",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/b9/b9c2dc8527f97d22bc4d1829a07da8face645660836428345fe7e6377ee60b50.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/axby-christmas_7552183815725877265"
-    },
-    {
-      "rank": 2,
-      "title": "Original audio",
-      "artist": "by DJ PAUL BIGATA OFFICIAL 2.0",
-      "clip_id": "7704612694343289601",
-      "tiktok_uses": 1000000,
-      "tiktok_uses_24h": 55566,
-      "tiktok_link": "https://www.tiktok.com/music/-7704612694343289601",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/87/879bb13dd1b876796c6e7a13667a8aac59317b34d6cac2de2cdb8ec4f83d09ed.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/dj-paul-bigata-official-20-jingle-bell-rock-brazil-dj-paul-bigata-v2_7704612694343289601"
-    },
-    {
-      "rank": 3,
-      "title": "Rockin' Around The Christmas Tree",
-      "artist": "Brenda Lee Official",
-      "clip_id": "6814378834477975553",
-      "tiktok_uses": 4000000,
-      "tiktok_uses_24h": 26476,
-      "tiktok_link": "https://www.tiktok.com/music/-6814378834477975553",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/c0/c07df5ae6c768672daf76d5bca16d8af912205482cf6683ac24ff5f730914347.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/brenda-lee-rockin-around-the-christmas-tree_6814378834477975553"
-    },
-    {
-      "rank": 4,
-      "title": "Original audio",
-      "artist": "by danifaxx00",
-      "clip_id": "7651749832045890325",
-      "tiktok_uses": 250000,
-      "tiktok_uses_24h": 21000,
-      "tiktok_link": "https://www.tiktok.com/music/-7651749832045890325",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/d5/d5c914eebc3cf1598b11d42b65fd598fe641ab3a5cb3c0ba920a1d509a452579.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/danifaxx-original-sound-danifaxx00_7651749832045890325"
-    },
-    {
-      "rank": 5,
-      "title": "Original audio",
-      "artist": "by DJVICTOR506_OFICIAL🇨🇷",
-      "clip_id": "7508835123119311621",
-      "tiktok_uses": 311000,
-      "tiktok_uses_24h": 20700,
-      "tiktok_link": "https://www.tiktok.com/music/-7508835123119311621",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/d4/d4b91481e2223759266d37488b608ce5a374b89a877ae47fc95858619e3050af.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/djvictor506plena-original-sound-djvictor506-oficial_7508835123119311621"
-    },
-    {
-      "rank": 6,
-      "title": "Montagem da Chupeta",
-      "artist": "Lthiago",
-      "clip_id": "7626731639871834113",
-      "tiktok_uses": 2000000,
-      "tiktok_uses_24h": 28299,
-      "tiktok_link": "https://www.tiktok.com/music/-7626731639871834113",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/fa/fa388df074c71bc9b444c39fec8c7a7889324f65d23d2900336dc40fba837af5.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/lthiago-montagem-da-chupeta_7626731639871834113"
-    },
-    {
-      "rank": 7,
-      "title": "My Starlight Angel",
-      "artist": "Martina Beckley",
-      "clip_id": "7708279803559839753",
-      "tiktok_uses": 214000,
-      "tiktok_uses_24h": 24000,
-      "tiktok_link": "https://www.tiktok.com/music/-7708279803559839753",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/1e/1eaf294445d2099d30d570ea08e3039e4ad72acaa25cc5fd8619d6e0a9f1f883.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/martina-beckley-my-starlight-angel_7708279803559839753"
-    },
-    {
-      "rank": 8,
-      "title": "Christmas",
-      "artist": "neozilla",
-      "clip_id": "7288944607224023042",
-      "tiktok_uses": 1000000,
-      "tiktok_uses_24h": 16906,
-      "tiktok_link": "https://www.tiktok.com/music/-7288944607224023042",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/30/303ce2da554fe1bb79bfc67f2d599b384b3e29527364d768e35a00d675114dca.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/neozilla-christmas_7288944607224023042"
-    },
-    {
-      "rank": 9,
-      "title": "Original audio",
-      "artist": "by AleX",
-      "clip_id": "7045977542955764481",
-      "tiktok_uses": 356000,
-      "tiktok_uses_24h": 12400,
-      "tiktok_link": "https://www.tiktok.com/music/-7045977542955764481",
-      "cover": "https://assets.tokchart.com/images/sounds_data/cover/9b/9bf01abd0a30abbb0c1feddda8680341c23b493bd123ec11a2760d813820ca8a.webp",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/alex-original-sound-krasavtschik_7045977542955764481"
-    },
-    {
-      "rank": 10,
-      "title": "Jingle Bell Rock",
-      "artist": "Bobby Helms",
-      "clip_id": "6814378818761918465",
-      "tiktok_uses": 4000000,
-      "tiktok_uses_24h": 13668,
-      "tiktok_link": "https://www.tiktok.com/music/-6814378818761918465",
-      "cover": "https://p16-sg.tiktokcdn.com/aweme/100x100/tos-alisg-v-2774/oQfT9V1VMAKEAMAY9BDMAeIffIAfwTMkUFErFS.jpeg",
-      "period_days": 30,
-      "tokchart_url": "https://tokchart.com/sounds/bobby-helms-jingle-bell-rock_6814378818761918465"
     }
   ]
 }
