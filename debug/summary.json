@@ -1,18 +1,22 @@
 {
-  "checked_at": "2026-12-08T21:58:38.593249+00:00",
+  "checked_at": "2026-12-09T06:48:17.490598+00:00",
   "runs": [
     {
       "lens": "Trending in US",
       "requested_url": "https://tokchart.com/trending/US",
       "final_url": "https://tokchart.com/tiktok-trending-sounds/united-states",
-      "rows": 7,
-      "html_bytes": 85007,
+      "rows": 6,
+      "html_bytes": 85038,
       "raw_html": "debug/raw_7.html"
     },
     {
       "lens": "Fastest growing",
-      "error": "The read operation timed out"
+      "requested_url": "https://tokchart.com/growing",
+      "final_url": "https://tokchart.com/tiktok-trending-sounds",
+      "rows": 9,
+      "html_bytes": 86790,
+      "raw_html": "debug/raw_30.html"
     }
   ],
-  "total_rows": 7
+  "total_rows": 15
 }
