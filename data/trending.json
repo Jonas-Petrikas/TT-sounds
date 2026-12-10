@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-09T06:48:17.490815+00:00",
+  "scraped_at": "2026-12-10T00:56:56.156476+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 15,
+  "count": 16,
   "lenses": [
     {
       "period_days": 7,
@@ -148,6 +148,18 @@
     },
     {
       "rank": 6,
+      "title": "Original audio",
+      "artist": "by Pro 1010",
+      "clip_id": "7705636308881820430",
+      "tiktok_uses": 345000,
+      "tiktok_uses_24h": 23862,
+      "tiktok_link": "https://www.tiktok.com/music/-7705636308881820430",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/73/73eade39089c4ff5d40b70898c8ac1fffd03e3b006b7521932479972653fb514.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/pro-1010-jd-habibi-original-song-by-pro1010_7705636308881820430"
+    },
+    {
+      "rank": 7,
       "title": "My Starlight Angel",
       "artist": "Martina Beckley",
       "clip_id": "7708279803559839753",
@@ -159,7 +171,7 @@
       "tokchart_url": "https://tokchart.com/sounds/martina-beckley-my-starlight-angel_7708279803559839753"
     },
     {
-      "rank": 7,
+      "rank": 8,
       "title": "Rockin' Around The Christmas Tree",
       "artist": "Brenda Lee Official",
       "clip_id": "6814378834477975553",
@@ -171,7 +183,7 @@
       "tokchart_url": "https://tokchart.com/sounds/brenda-lee-rockin-around-the-christmas-tree_6814378834477975553"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "Original audio",
       "artist": "by AleX",
       "clip_id": "7045977542955764481",
@@ -183,7 +195,7 @@
       "tokchart_url": "https://tokchart.com/sounds/alex-original-sound-krasavtschik_7045977542955764481"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Christmas",
       "artist": "neozilla",
       "clip_id": "7288944607224023042",
