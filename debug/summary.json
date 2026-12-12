@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T09:16:40.063019+00:00",
+  "checked_at": "2026-12-12T03:26:07.288978+00:00",
   "runs": [
     {
       "lens": "Trending in US",
@@ -13,10 +13,10 @@
       "lens": "Fastest growing",
       "requested_url": "https://tokchart.com/growing",
       "final_url": "https://tokchart.com/tiktok-trending-sounds",
-      "rows": 5,
-      "html_bytes": 86627,
+      "rows": 10,
+      "html_bytes": 86736,
       "raw_html": "debug/raw_30.html"
     }
   ],
-  "total_rows": 10
+  "total_rows": 15
 }

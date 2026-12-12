@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-11T09:16:40.063287+00:00",
+  "scraped_at": "2026-12-12T03:26:07.289149+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 10,
+  "count": 15,
   "lenses": [
     {
       "period_days": 7,
@@ -124,6 +124,18 @@
     },
     {
       "rank": 5,
+      "title": "Teri Shoshon mein",
+      "artist": "ᯓ 𝐉ᴇᴏ𝐍 𝐌ᴜɴɪ𝐀-🕷️",
+      "clip_id": "7703167352636033813",
+      "tiktok_uses": 76000,
+      "tiktok_uses_24h": 29022,
+      "tiktok_link": "https://www.tiktok.com/music/-7703167352636033813",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/66/66f82e103faf557085ce46d25882f7f8390c9bf45b91f34c3fae91c27d6ec865.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/teri-shoshon-mein_7703167352636033813"
+    },
+    {
+      "rank": 6,
       "title": "Original audio",
       "artist": "by al fa",
       "clip_id": "7711764189530442503",
@@ -133,6 +145,54 @@
       "cover": "https://assets.tokchart.com/images/sounds_data/cover/45/457c9b75d629a71277d009e0e03a0a128066090497a1acebc0cc01942dfa56ee.webp",
       "period_days": 30,
       "tokchart_url": "https://tokchart.com/sounds/al-fa-original-sound-leprincederedou_7711764189530442503"
+    },
+    {
+      "rank": 7,
+      "title": "Original audio",
+      "artist": "by Chetito",
+      "clip_id": "7714156563414666036",
+      "tiktok_uses": 84000,
+      "tiktok_uses_24h": 12767,
+      "tiktok_link": "https://www.tiktok.com/music/-7714156563414666036",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/a6/a67822dbe6c2f65b88dadebb11678de4567c25c082adcf5108df7d527e094a03.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/chetito-original-sound-chetitowc_7714156563414666036"
+    },
+    {
+      "rank": 8,
+      "title": "Original audio",
+      "artist": "by エヌエッディ",
+      "clip_id": "7692498504433912594",
+      "tiktok_uses": 405000,
+      "tiktok_uses_24h": 15600,
+      "tiktok_link": "https://www.tiktok.com/music/-7692498504433912594",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/ff/ff576f7aa6ad4e3ac2545172668b7d84e1b81033c977a2500e61c10f594ad0df.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/original-sound-enu-keioubqsn_7692498504433912594"
+    },
+    {
+      "rank": 9,
+      "title": "Original audio",
+      "artist": "by 🕺🏼Hoodie fam🌏",
+      "clip_id": "7686746317847235336",
+      "tiktok_uses": 65000,
+      "tiktok_uses_24h": 4300,
+      "tiktok_link": "https://www.tiktok.com/music/-7686746317847235336",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/66/66a3084a0b78a7d744c86cdd263a020ed78364413fb690681f6e63ca1983c687.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/hoodie-fam-original-sound-hoodiefamfam_7686746317847235336"
+    },
+    {
+      "rank": 10,
+      "title": "forget everything",
+      "artist": "PROTZ MARC KEANU",
+      "clip_id": "7601137889958709249",
+      "tiktok_uses": 153000,
+      "tiktok_uses_24h": 12100,
+      "tiktok_link": "https://www.tiktok.com/music/-7601137889958709249",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/0f/0f93d280d6d10d899971ffb37238ef9ead76cc212cb7ef75f50bb18a8c2b008f.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/protz-marc-keanu-forget-everything_7601137889958709249"
     }
   ]
 }
