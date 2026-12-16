@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-15T07:43:37.460838+00:00",
+  "scraped_at": "2026-12-16T04:46:32.618300+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 12,
+  "count": 15,
   "lenses": [
     {
       "period_days": 7,
@@ -16,6 +16,18 @@
   "sounds": [
     {
       "rank": 1,
+      "title": "Original audio",
+      "artist": "by Sachi 💋",
+      "clip_id": "7709487368244972309",
+      "tiktok_uses": 103000,
+      "tiktok_uses_24h": 8800,
+      "tiktok_link": "https://www.tiktok.com/music/-7709487368244972309",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/e8/e83c60428e8007a73b30e412ceb5184d99c48e4a73744cd62e502b93825bd9cd.webp",
+      "period_days": 7,
+      "tokchart_url": "https://tokchart.com/sounds/sachi-original-sound-may181011_7709487368244972309"
+    },
+    {
+      "rank": 2,
       "title": "My Starlight Angel",
       "artist": "Martina Beckley",
       "clip_id": "7708279803559839753",
@@ -27,7 +39,7 @@
       "tokchart_url": "https://tokchart.com/sounds/martina-beckley-my-starlight-angel_7708279803559839753"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "title": "Rockin' Around The Christmas Tree",
       "artist": "Brenda Lee Official",
       "clip_id": "6814378834477975553",
@@ -39,7 +51,7 @@
       "tokchart_url": "https://tokchart.com/sounds/brenda-lee-rockin-around-the-christmas-tree_6814378834477975553"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "title": "Paper Moon Static",
       "artist": "Marnie Cusk",
       "clip_id": "7684150368565250075",
@@ -51,7 +63,7 @@
       "tokchart_url": "https://tokchart.com/sounds/marnie-cusk-paper-moon-static_7684150368565250075"
     },
     {
-      "rank": 4,
+      "rank": 5,
       "title": "Original audio",
       "artist": "by danifaxx00",
       "clip_id": "7651749832045890325",
@@ -148,6 +160,30 @@
     },
     {
       "rank": 8,
+      "title": "Original audio",
+      "artist": "by Sachi 💋",
+      "clip_id": "7709487368244972309",
+      "tiktok_uses": 103000,
+      "tiktok_uses_24h": 8800,
+      "tiktok_link": "https://www.tiktok.com/music/-7709487368244972309",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/e8/e83c60428e8007a73b30e412ceb5184d99c48e4a73744cd62e502b93825bd9cd.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/sachi-original-sound-may181011_7709487368244972309"
+    },
+    {
+      "rank": 9,
+      "title": "Spectacular Moment",
+      "artist": "life motivation",
+      "clip_id": "7686151089847486481",
+      "tiktok_uses": 202000,
+      "tiktok_uses_24h": 6300,
+      "tiktok_link": "https://www.tiktok.com/music/-7686151089847486481",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/e5/e52a70c85b8d3c863e61e0fbddd075299125882ab5544ab767e296be1040a1be.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/life-motivation-spectacular-moment_7686151089847486481"
+    },
+    {
+      "rank": 10,
       "title": "Original audio",
       "artist": "by 🕺🏼Hoodie fam🌏",
       "clip_id": "7686746317847235336",
