@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-22T14:10:12.782659+00:00",
+  "scraped_at": "2026-12-22T20:27:02.797950+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 13,
+  "count": 15,
   "lenses": [
     {
       "period_days": 7,
@@ -148,6 +148,18 @@
     },
     {
       "rank": 7,
+      "title": "Original audio",
+      "artist": "by Nelson Ortiz",
+      "clip_id": "7706055270488722194",
+      "tiktok_uses": 147000,
+      "tiktok_uses_24h": 25800,
+      "tiktok_link": "https://www.tiktok.com/music/-7706055270488722194",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/8a/8a7b144ba10347b06a270c4e8b2199ace97f21137d048a0638ab986e1ebbc77c.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/nelson-ortiz-original-sound-anuelaa-rhlm26_7706055270488722194"
+    },
+    {
+      "rank": 8,
       "title": "Christmas",
       "artist": "Axby",
       "clip_id": "7552183815725877265",
@@ -159,7 +171,7 @@
       "tokchart_url": "https://tokchart.com/sounds/axby-christmas_7552183815725877265"
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "The End Of The World - From “Avengers: Doomsday”",
       "artist": "SIENNA SPIRO",
       "clip_id": "7715155665435199494",
@@ -169,6 +181,18 @@
       "cover": "https://assets.tokchart.com/images/sounds_data/cover/54/54fe3c901d650200ed086bbe5b99f73616420467b6adabd630b7f21bdf4c3509.webp",
       "period_days": 30,
       "tokchart_url": "https://tokchart.com/sounds/sienna-spiro-the-end-of-the-world-from-avengers-doomsday_7715155665435199494"
+    },
+    {
+      "rank": 10,
+      "title": "Original audio",
+      "artist": "by 🧛🏻",
+      "clip_id": "7714837213388819208",
+      "tiktok_uses": 101000,
+      "tiktok_uses_24h": 17300,
+      "tiktok_link": "https://www.tiktok.com/music/-7714837213388819208",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/69/69721ad6d8e20d326737514aa6808553a943e6647f0c27352341ceda34276dfa.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/original-sound-xtpxttxn_7714837213388819208"
     }
   ]
 }
