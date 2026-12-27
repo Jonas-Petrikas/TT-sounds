@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-27T08:54:44.449728+00:00",
+  "scraped_at": "2026-12-27T16:59:04.343910+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 13,
+  "count": 17,
   "lenses": [
     {
       "period_days": 7,
@@ -136,6 +136,18 @@
     },
     {
       "rank": 4,
+      "title": "Burgundy Red",
+      "artist": "Sunset Rollercoaster",
+      "clip_id": "7385439939243329553",
+      "tiktok_uses": 2000000,
+      "tiktok_uses_24h": 773952,
+      "tiktok_link": "https://www.tiktok.com/music/-7385439939243329553",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/04/04b689f1e9e6a999ad423008c5f14cfabb64ea8080b913597e031c09e3d8d05a.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/sunset-rollercoaster-burgundy-red_7385439939243329553"
+    },
+    {
+      "rank": 5,
       "title": "Impostor Syndrome",
       "artist": "",
       "clip_id": "6732289037412878337",
@@ -147,7 +159,43 @@
       "tokchart_url": "https://tokchart.com/sounds/sidney-gish-impostor-syndrome_6732289037412878337"
     },
     {
-      "rank": 5,
+      "rank": 6,
+      "title": "Do What You Gotta",
+      "artist": "PREP",
+      "clip_id": "7558594845746317328",
+      "tiktok_uses": 935000,
+      "tiktok_uses_24h": 229333,
+      "tiktok_link": "https://www.tiktok.com/music/-7558594845746317328",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/d4/d4b661a39447fe93efc2556c4d606d41f6fe93c0a636a47453552ea9a3a8eff6.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/prep-do-what-you-gotta_7558594845746317328"
+    },
+    {
+      "rank": 7,
+      "title": "Original audio",
+      "artist": "by 伍六柒",
+      "clip_id": "7715340190210067218",
+      "tiktok_uses": 961000,
+      "tiktok_uses_24h": 248333,
+      "tiktok_link": "https://www.tiktok.com/music/-7715340190210067218",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/2c/2c8cd6128900e5863f49a49d4179d3bc086e8595b4ec04e5ed05ee417018865c.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/zhenl-becoming-me_7715340190210067218"
+    },
+    {
+      "rank": 8,
+      "title": "Original audio",
+      "artist": "by 伍六柒",
+      "clip_id": "7715340088000613127",
+      "tiktok_uses": 1000000,
+      "tiktok_uses_24h": 556849,
+      "tiktok_link": "https://www.tiktok.com/music/-7715340088000613127",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/2c/2c8cd6128900e5863f49a49d4179d3bc086e8595b4ec04e5ed05ee417018865c.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/zhenl-beautifully-unfinished_7715340088000613127"
+    },
+    {
+      "rank": 9,
       "title": "Here With Me",
       "artist": "user42210571873",
       "clip_id": "7236182687098341377",
@@ -159,7 +207,7 @@
       "tokchart_url": "https://tokchart.com/sounds/d4vd-here-with-me_7236182687098341377"
     },
     {
-      "rank": 6,
+      "rank": 10,
       "title": "If I Ever Get Around To Living (Album Version)",
       "artist": "johnmayer",
       "clip_id": "6705315868227667969",
