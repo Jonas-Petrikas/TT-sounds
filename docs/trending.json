@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-28T09:52:59.157333+00:00",
+  "scraped_at": "2026-12-28T20:51:17.508671+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 16,
+  "count": 18,
   "lenses": [
     {
       "period_days": 7,
@@ -184,6 +184,18 @@
     },
     {
       "rank": 7,
+      "title": "Seasons of Love",
+      "artist": "Rosario Dawson & Taye Diggs & Idina Menzel & Jesse L. Martin & Adam Pascal & Tracie Thoms & Anthony Rapp & Wilson Jermaine Heredia",
+      "clip_id": "6704943876093790210",
+      "tiktok_uses": 2000000,
+      "tiktok_uses_24h": 677116,
+      "tiktok_link": "https://www.tiktok.com/music/-6704943876093790210",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/ca/ca04a423ec4862bf026ea279fa03808066730b5afc225f162a915832fe96713b.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/rosario-dawson-taye-diggs-idina-menzel-jesse-l-martin-adam-pascal-tracie-thoms-anthony-rapp-wilson-jermaine-heredia-seasons-of-love_6704943876093790210"
+    },
+    {
+      "rank": 8,
       "title": "LOVE YA!",
       "artist": "HYUKOH",
       "clip_id": "6702043720411252738",
@@ -195,7 +207,19 @@
       "tokchart_url": "https://tokchart.com/sounds/hyukoh-love-ya_6702043720411252738"
     },
     {
-      "rank": 8,
+      "rank": 9,
+      "title": "Original audio",
+      "artist": "by 伍六柒",
+      "clip_id": "7715338950734924545",
+      "tiktok_uses": 2000000,
+      "tiktok_uses_24h": 595118,
+      "tiktok_link": "https://www.tiktok.com/music/-7715338950734924545",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/07/077157975a4135c4fb20f98154c140ba7355ccca99baefd6eaa4d20dc8837147.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/zhenl-window-light-stories_7715338950734924545"
+    },
+    {
+      "rank": 10,
       "title": "Stop This Train",
       "artist": "johnmayer",
       "clip_id": "6696412515552724993",
