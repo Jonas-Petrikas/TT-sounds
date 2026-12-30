@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-30T09:24:23.057602+00:00",
+  "scraped_at": "2026-12-30T21:18:51.160247+00:00",
   "region": "US",
   "source": "tokchart.com",
-  "count": 17,
+  "count": 18,
   "lenses": [
     {
       "period_days": 7,
@@ -196,6 +196,18 @@
     },
     {
       "rank": 8,
+      "title": "Original audio",
+      "artist": "by 伍六柒",
+      "clip_id": "7715338840438033172",
+      "tiktok_uses": 2000000,
+      "tiktok_uses_24h": 266530,
+      "tiktok_link": "https://www.tiktok.com/music/-7715338840438033172",
+      "cover": "https://assets.tokchart.com/images/sounds_data/cover/4d/4dd74a54e1bd09937ac5afbc3528b521e1dff9d7ed0ff85ac510762a573ea78c.webp",
+      "period_days": 30,
+      "tokchart_url": "https://tokchart.com/sounds/zhenl-the-days-we-never-planned_7715338840438033172"
+    },
+    {
+      "rank": 9,
       "title": "Impostor Syndrome",
       "artist": "",
       "clip_id": "6732289037412878337",
@@ -207,7 +219,7 @@
       "tokchart_url": "https://tokchart.com/sounds/sidney-gish-impostor-syndrome_6732289037412878337"
     },
     {
-      "rank": 9,
+      "rank": 10,
       "title": "Seasons of Love",
       "artist": "Rosario Dawson & Taye Diggs & Idina Menzel & Jesse L. Martin & Adam Pascal & Tracie Thoms & Anthony Rapp & Wilson Jermaine Heredia",
       "clip_id": "6704943876093790210",
