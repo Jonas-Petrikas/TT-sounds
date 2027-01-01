@@ -1,12 +1,12 @@
 {
-  "checked_at": "2027-01-01T09:51:57.787824+00:00",
+  "checked_at": "2027-01-01T18:16:33.938181+00:00",
   "runs": [
     {
       "lens": "Trending in US",
       "requested_url": "https://tokchart.com/trending/US",
       "final_url": "https://tokchart.com/tiktok-trending-sounds/united-states",
       "rows": 5,
-      "html_bytes": 86389,
+      "html_bytes": 85924,
       "raw_html": "debug/raw_7.html"
     },
     {
